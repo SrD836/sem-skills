@@ -114,7 +114,7 @@ evals/<skill>/                    cases, criteria, raw answers, scores, trigger 
 chat/<skill>.md                   paste-in version for chat assistants
 ```
 
-The `SKILL.md` opens with when to use it and when not to, so the assistant does not reach for it on the wrong job.
+The `SKILL.md` opens with when to use it and when not to, so the assistant does not reach for it on the wrong job. New to skills? [What is a Claude skill?](https://semanalia.com/what-is-a-claude-skill/)
 
 ## How we test
 
