@@ -6,9 +6,9 @@
   <img src="assets/hero.svg" alt="Semanalia skills. Read it. Check it. Install it." width="100%">
 </p>
 
-# Semanalia skills
+# Semanalia skills: tested Claude skills for Claude Code and other agents
 
-Skills for AI assistants, one for each [Semanalia](https://semanalia.com) post. Each is a short procedure your assistant follows on a real job (audit a project, test a plan, review advice), with the tests that show whether it does better than the same model without it, and a file of sources for every claim it makes.
+A free library of Claude skills (Agent Skills in the `SKILL.md` format) for Claude Code, Codex, Cursor and Gemini CLI, one for each [Semanalia](https://semanalia.com) post. Each skill is a short procedure your assistant follows on a real job (audit a project, test a plan, review advice), with blind-graded tests that show whether it beats the same model without it, and a file of sources for every claim it makes.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 ![Skills: 21](https://img.shields.io/badge/skills-21-7ee787)
@@ -33,6 +33,41 @@ Or inside Claude Code, one command at a time:
 - **ChatGPT, Claude or Gemini in the browser:** open `chat/<skill>.md`, copy the text and paste it at the start of a conversation.
 
 Pin a version with a tag once one is published: `claude plugin marketplace add SrD836/sem-skills@v1.7.0`.
+
+## Which Claude skill should I use?
+
+Pick by the job. Each name links to the skill's page, with install, trigger phrases and test result.
+
+**Coding agents and AI at work**
+- Re-plan a roadmap or estimate for AI coding agents from the checks your project really has: [semdynamo](https://semanalia.com/skills/semdynamo/)
+- Decide which tasks to hand to an AI agent and which to keep: [semmetis](https://semanalia.com/skills/semmetis/)
+- Set what an agent may do alone, and audit its permissions: [semtessera](https://semanalia.com/skills/semtessera/)
+- Turn a job you repeat with an agent into a written setup (brief, memory, skill, pass/fail test): [semscribe](https://semanalia.com/skills/semscribe/)
+- Trim long agent instructions without losing what matters: [semoccam](https://semanalia.com/skills/semoccam/)
+- Audit and prune what an agent remembers: [semlethe](https://semanalia.com/skills/semlethe/)
+- Run the knowledge loop of a team of agents on a recurring job: [semvarro](https://semanalia.com/skills/semvarro/)
+- Compare several AI models and find what all of them missed: [semparallax](https://semanalia.com/skills/semparallax/)
+
+**Security**
+- Find quantum-vulnerable cryptography (RSA, elliptic curves) and plan the migration: [semqcrypt](https://semanalia.com/skills/semqcrypt/)
+
+**Business**
+- Check how exposed a SaaS or subscription business is to AI: [semhall](https://semanalia.com/skills/semhall/)
+- Choose between selling a robot or agent, charging per job, or running the service: [semagora](https://semanalia.com/skills/semagora/)
+
+**Writing, learning and audience**
+- Write to find out what you think before you ask a model: [semtabula](https://semanalia.com/skills/semtabula/)
+- Review a story, script or thread so it holds attention and stays honest: [semgriot](https://semanalia.com/skills/semgriot/)
+- Review audience-growth tactics built on cognitive biases: [semcicero](https://semanalia.com/skills/semcicero/)
+- Plan a week of posting on X against what its open-source ranking code says: [semcadence](https://semanalia.com/skills/semcadence/)
+- Learn a skill by being corrected instead of watching tutorials: [semelenchus](https://semanalia.com/skills/semelenchus/)
+
+**Career, plans and routines**
+- Test a career move driven by fear of AI: [semtiller](https://semanalia.com/skills/semtiller/)
+- Plan a change of direction with a test before the jump: [semjanus](https://semanalia.com/skills/semjanus/)
+- Turn your values into a weekly plan: [sempolaris](https://semanalia.com/skills/sempolaris/)
+- Protect a daily block of focused time, or test a viral routine: [semwalden](https://semanalia.com/skills/semwalden/)
+- Decide what to maintain and what to let rot: [sembosun](https://semanalia.com/skills/sembosun/)
 
 ## The skills
 
