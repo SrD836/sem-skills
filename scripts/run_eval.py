@@ -25,7 +25,8 @@ def claude(model, prompt, plugin=None, timeout=900):
     env = dict(os.environ, CLAUDE_CODE_DISABLE_CLAUDE_MDS="1", ENABLE_CLAUDEAI_MCP_SERVERS="false")
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=tmp, env=env,
-                           timeout=timeout, encoding="utf-8")
+                           timeout=timeout, encoding="utf-8",
+                           creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     if r.returncode != 0 and not r.stdout.strip():
         raise RuntimeError("claude failed: " + r.stderr[:500])
     return r.stdout.strip()

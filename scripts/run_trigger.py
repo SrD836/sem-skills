@@ -69,7 +69,8 @@ def ask(model, query, plugin_names, timeout=240):
     env = dict(os.environ, CLAUDE_CODE_DISABLE_CLAUDE_MDS="1", ENABLE_CLAUDEAI_MCP_SERVERS="false")
     with tempfile.TemporaryDirectory() as tmp:
         run = subprocess.run(cmd, input=query, capture_output=True, text=True, cwd=tmp, env=env,
-                             timeout=timeout, encoding="utf-8")
+                             timeout=timeout, encoding="utf-8",
+                           creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     if run.returncode != 0 and not run.stdout.strip():
         raise RuntimeError("claude failed: " + run.stderr[:300])
     return skills_called(run.stdout)
