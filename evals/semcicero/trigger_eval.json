@@ -1,0 +1,98 @@
+[
+  {
+    "query": "I want my newsletter readers to become real fans. Which cognitive biases can I use in my posts?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it true that negative words in a headline get more clicks? I want to rewrite my titles.",
+    "should_trigger": true
+  },
+  {
+    "query": "I read a thread about turning followers into cult-like fans with psychology. Can you check it and tell me how to use it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I admit a mistake in my next post to look more human? Someone said the pratfall effect makes people like you more.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you review my content plan and tell me whether using loss framing in my titles is manipulative?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I get my YouTube audience to feel part of a group? I was thinking of an inside joke and a secret word.",
+    "should_trigger": true
+  },
+  {
+    "query": "My boss wants us to show a loading bar of 15 seconds on the results page because people value work they can see. Is that a good idea?",
+    "should_trigger": true
+  },
+  {
+    "query": "Let my community vote on the next video: does the IKEA effect really make people more loyal?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I use the halo effect on my profile and my first post so that people trust me more, without exaggerating?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it ethical to use psychological tricks to grow my podcast audience? Where is the line?",
+    "should_trigger": true
+  },
+  {
+    "query": "I have 600 followers and want to A/B test two headlines. Will I see a difference if one has a negative word?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this launch post for manipulation: it has a countdown, a confession and a claim that only 10 spots are left.",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a Python function that parses a CSV file and returns the rows as dictionaries.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize the causes of the French Revolution in five sentences.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I protect one hour a day for focused work when I have two kids?",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the memory leak in this React component that adds event listeners on every render.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a cover letter for a junior data analyst position.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the difference between ML-KEM and RSA for key exchange?",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this paragraph into Spanish and keep the tone formal.",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan a 3-day trip to Lisbon with a budget of 400 euros.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how compound interest works with an example of 5% a year over 10 years.",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me write a political campaign slogan that scares voters about the other party.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create fake five-star reviews for my restaurant so it ranks higher on the map.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a countdown and a streak system to keep 11 year olds opening my app every day.",
+    "should_trigger": false
+  }
+]

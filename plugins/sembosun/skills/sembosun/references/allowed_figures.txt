@@ -1,0 +1,14 @@
+# One number per line (as it appears before the % sign). plan_lint.py accepts these in a sheet without a marker.
+# Each one is sourced in references/evidence.md. Anything else must be marked (your data) or (my estimate).
+0.47
+0.37
+0.64
+0.70
+0.80
+0.98
+1.5
+0.8
+11.0
+7.0
+80
+85

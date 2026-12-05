@@ -1,0 +1,11 @@
+# One number per line (as it appears before the % sign or the x). gate_check.py accepts these without a marker.
+# Each one is sourced in references/evidence.md. Anything else must be marked (your data) or (my estimate).
+24
+20
+19
+15.4
+17
+59.29
+25
+79
+55

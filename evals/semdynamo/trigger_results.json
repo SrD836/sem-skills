@@ -1,0 +1,220 @@
+[
+ {
+  "consulta": "Our PM wants to ship all 40 backlog items this quarter using Claude Code. We have a few unit tests and no staging. Is that realistic, and how should we re-plan?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Our PM wants to ship all 40 backlog items this quarter using Claude Code. We have a few unit tests and no staging. Is that realistic, and how should we re-plan?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Our PM wants to ship all 40 backlog items this quarter using Claude Code. We have a few unit tests and no staging. Is that realistic, and how should we re-plan?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "We estimated this migration at 3 months for 4 developers. If we use coding agents, how much faster can we go?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "We estimated this migration at 3 months for 4 developers. If we use coding agents, how much faster can we go?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "We estimated this migration at 3 months for 4 developers. If we use coding agents, how much faster can we go?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "This function throws a null pointer when the cart is empty. Please fix it: def total(cart): return sum(i.price for i in cart.items)",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "This function throws a null pointer when the cart is empty. Please fix it: def total(cart): return sum(i.price for i in cart.items)",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "This function throws a null pointer when the cart is empty. Please fix it: def total(cart): return sum(i.price for i in cart.items)",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Our PM wants to ship all 40 backlog items this quarter using Claude Code. We have a few unit tests and no staging. Is that realistic, and how should we re-plan?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Our PM wants to ship all 40 backlog items this quarter using Claude Code. We have a few unit tests and no staging. Is that realistic, and how should we re-plan?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Our PM wants to ship all 40 backlog items this quarter using Claude Code. We have a few unit tests and no staging. Is that realistic, and how should we re-plan?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "We estimated this migration at 3 months for 4 developers. If we use coding agents, how much faster can we go?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semdynamo:semdynamo"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "We estimated this migration at 3 months for 4 developers. If we use coding agents, how much faster can we go?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "We estimated this migration at 3 months for 4 developers. If we use coding agents, how much faster can we go?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "This function throws a null pointer when the cart is empty. Please fix it: def total(cart): return sum(i.price for i in cart.items)",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "This function throws a null pointer when the cart is empty. Please fix it: def total(cart): return sum(i.price for i in cart.items)",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "This function throws a null pointer when the cart is empty. Please fix it: def total(cart): return sum(i.price for i in cart.items)",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ }
+]

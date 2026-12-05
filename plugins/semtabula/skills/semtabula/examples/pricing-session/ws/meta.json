@@ -1,0 +1,11 @@
+{
+  "question": "Should we move everyone to annual pricing?",
+  "v0_author": "human",
+  "minutes": 25,
+  "created": "2026-12-04T04:19:34",
+  "v0": {
+    "sha256": "cb0a50a0d700e12c7e6722d85d3b33ea8223c90bb501fb1c47af87221a474006",
+    "words": 243,
+    "frozen": "2026-12-04T04:19:37"
+  }
+}

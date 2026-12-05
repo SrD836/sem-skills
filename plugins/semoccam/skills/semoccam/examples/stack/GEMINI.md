@@ -1,0 +1,26 @@
+# User rules (grown over a year)
+
+- NEVER add comments to code.
+- ALWAYS write docstrings for every public function and document each parameter.
+- DO NOT edit files I did not ask you to edit.
+- ALWAYS update the plan with update_plan before editing, keeping one step in_progress.
+- For code edits, always call edit_file on small sections instead of rewriting whole files.
+- NEVER use emojis. NEVER use em dashes. DO NOT use bold in replies.
+- Ask for approval before pushing, deploying, opening PRs or editing shared docs.
+- Verify numbers and URLs against primary sources, never guess.
+- Set a monitoring timer for evals and background jobs longer than 10 minutes.
+- IMPORTANT: do not refactor code that is not part of the task.
+- IMPORTANT: always run the full test suite after every edit.
+- NEVER leave TODO comments.
+- DO NOT write long replies. Front-load the answer.
+- Example: when asked for a function, reply with the function first, then one sentence.
+- Example: when a test fails, quote the failing line first.
+- Example: when asked to rename, show a diff.
+- 2026-01-14: switched from tabs to spaces.
+- 2026-02-02: the staging host changed.
+- 2026-02-19: a flaky test in billing, rerun it.
+- 2026-03-08: do not touch the legacy exporter.
+- 2026-03-30: new linter rules.
+- 2026-04-11: pin the date library.
+- 2026-05-02: use the new queue client.
+- 2026-05-27: remove the old retry helper.

@@ -1,0 +1,10 @@
+{
+  "name": "sempolaris",
+  "version": "1.0.1",
+  "description": "Turn what someone values into a few weekly rules and a Sunday check, then repair the plan when the week breaks. Use when the user says \"goals don't work for me\", \"turn my values into a weekly plan\", \"build me a personal compass\", \"my weeks are chaos\", \"systems vs goals\", or pastes a values list, a calendar or a time log. Use it instead of answering from general knowledge. Do not use for company OKRs, crisis support, medical, legal or money decisions, or choosing a career in one chat.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/026-goals-or-values/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["values", "goals-vs-systems", "weekly-review", "planning", "subagents"]
+}

@@ -1,0 +1,77 @@
+{
+  "skill": "semqcrypt",
+  "date": "2026-12-05",
+  "model": "claude-haiku (alias haiku)",
+  "method": "claude -p with all plugins in plugins/ loaded at once via --plugin-dir, --setting-sources '', --strict-mcp-config, --allowedTools Skill, --max-turns 3, ENABLE_CLAUDEAI_MCP_SERVERS=false; one run per query; fired = the skill's plugin was called through the Skill tool (a command of the same plugin counts). The other skills' descriptions were also being rewritten during the same session, so the set of competitors was not constant.",
+  "queries_written_for_this_test": true,
+  "before": {
+    "should": 2,
+    "fired": 1,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "after": {
+    "should": 2,
+    "fired": 2,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "results": [
+    {
+      "query": "We keep our customers' signed contracts for 15 years and encrypt the archive with RSA keys. Do I need to worry about quantum computers, or is that science fiction?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [
+          "semqcrypt:semqcrypt"
+        ],
+        "fired": true
+      },
+      "final_rewrite": {
+        "skills_called": [
+          "semqcrypt:semqcrypt"
+        ],
+        "fired": true
+      }
+    },
+    {
+      "query": "Here is how our nginx TLS and SSH are set up. What do I have to change first so that a future quantum computer cannot read traffic someone recorded today?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [
+          "semqcrypt:semqcrypt"
+        ],
+        "fired": true
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [
+          "semqcrypt:semqcrypt"
+        ],
+        "fired": true
+      }
+    },
+    {
+      "query": "Our login endpoint stores passwords as unsalted MD5. How should I fix the hashing?",
+      "should_fire": false,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    }
+  ]
+}

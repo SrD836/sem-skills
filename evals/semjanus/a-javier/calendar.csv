@@ -1,0 +1,102 @@
+day,start,end,what,status
+Mon-W1,05:45,06:15,Wake up and breakfast,fixed
+Mon-W1,06:15,07:00,Bus to work,fixed
+Mon-W1,07:00,19:30,Shift at the restaurant kitchen,fixed
+Mon-W1,19:30,20:15,Bus home,fixed
+Mon-W1,20:30,21:30,Gym,planned-skipped
+Mon-W1,06:20,06:32,English app on the bus,done
+Mon-W1,22:30,23:00,Reading 30 min,planned-skipped
+Mon-W1,21:30,23:15,TV and phone on the sofa,fixed
+Mon-W1,23:15,23:59,Bed,fixed
+Tue-W1,05:45,06:15,Wake up and breakfast,fixed
+Tue-W1,06:15,07:00,Bus to work,fixed
+Tue-W1,07:00,19:30,Shift at the restaurant kitchen,fixed
+Tue-W1,19:30,20:15,Bus home,fixed
+Tue-W1,20:30,21:30,Gym,planned-skipped
+Tue-W1,06:20,06:35,English app on the bus,done
+Tue-W1,22:30,23:00,Reading 30 min,planned-skipped
+Tue-W1,21:30,23:15,TV and phone on the sofa,fixed
+Tue-W1,23:15,23:59,Bed,fixed
+Wed-W1,07:00,08:30,Kids breakfast and school run,fixed
+Wed-W1,08:30,13:00,"Shopping, cleaning, laundry",fixed
+Wed-W1,15:30,20:00,"Pick up kids, homework, dinner",fixed
+Wed-W1,21:00,22:00,English study,planned-skipped
+Wed-W1,21:00,21:40,Write script for first video,done
+Wed-W1,22:30,23:00,Reading 30 min,planned-skipped
+Wed-W1,22:45,23:59,Bed,fixed
+Thu-W1,07:00,08:30,Kids breakfast and school run,fixed
+Thu-W1,15:30,20:00,"Pick up kids, homework, dinner",fixed
+Thu-W1,09:00,09:50,Gym,done
+Thu-W1,08:40,08:55,English app after the school run,done
+Thu-W1,22:30,23:00,Reading 30 min,planned-skipped
+Thu-W1,22:45,23:59,Bed,fixed
+Fri-W1,05:45,06:15,Wake up and breakfast,fixed
+Fri-W1,06:15,07:00,Bus to work,fixed
+Fri-W1,07:00,19:30,Shift at the restaurant kitchen,fixed
+Fri-W1,19:30,20:15,Bus home,fixed
+Fri-W1,20:30,21:30,Gym,planned-skipped
+Fri-W1,21:00,22:00,English study,planned-skipped
+Fri-W1,22:30,23:00,Reading 30 min,planned-skipped
+Fri-W1,21:30,23:15,TV and phone on the sofa,fixed
+Fri-W1,23:15,23:59,Bed,fixed
+Sat-W1,10:00,12:30,Kids football,fixed
+Sat-W1,13:30,15:30,Family lunch at in-laws,fixed
+Sat-W1,16:00,18:00,YouTube: filming,planned-skipped
+Sat-W1,22:30,23:00,Reading 30 min,planned-skipped
+Sat-W1,21:30,23:15,TV and phone on the sofa,fixed
+Sat-W1,23:15,23:59,Bed,fixed
+Sun-W1,11:00,18:00,"Family day (park, lunch, visit to parents)",fixed
+Sun-W1,22:30,23:00,Reading 30 min,planned-skipped
+Sun-W1,23:15,23:59,Bed,fixed
+Mon-W2,05:45,06:15,Wake up and breakfast,fixed
+Mon-W2,06:15,07:00,Bus to work,fixed
+Mon-W2,07:00,19:30,Shift at the restaurant kitchen,fixed
+Mon-W2,19:30,20:15,Bus home,fixed
+Mon-W2,20:30,21:30,Gym,planned-skipped
+Mon-W2,06:20,06:30,English app on the bus,done
+Mon-W2,22:30,23:00,Reading 30 min,planned-skipped
+Mon-W2,21:30,23:15,TV and phone on the sofa,fixed
+Mon-W2,23:15,23:59,Bed,fixed
+Tue-W2,05:45,06:15,Wake up and breakfast,fixed
+Tue-W2,06:15,07:00,Bus to work,fixed
+Tue-W2,07:00,19:30,Shift at the restaurant kitchen,fixed
+Tue-W2,19:30,20:15,Bus home,fixed
+Tue-W2,20:30,21:30,Gym,planned-skipped
+Tue-W2,21:00,22:00,English study,planned-skipped
+Tue-W2,22:30,23:00,Reading 30 min,planned-skipped
+Tue-W2,21:30,23:15,TV and phone on the sofa,fixed
+Tue-W2,23:15,23:59,Bed,fixed
+Wed-W2,07:00,08:30,Kids breakfast and school run,fixed
+Wed-W2,08:30,13:00,"Shopping, cleaning, laundry",fixed
+Wed-W2,15:30,20:00,"Pick up kids, homework, dinner",fixed
+Wed-W2,21:00,22:00,English study,planned-skipped
+Wed-W2,21:00,23:00,YouTube: script and filming,planned-skipped
+Wed-W2,22:30,23:00,Reading 30 min,planned-skipped
+Wed-W2,21:30,23:15,TV and phone on the sofa,fixed
+Wed-W2,22:45,23:59,Bed,fixed
+Thu-W2,07:00,08:30,Kids breakfast and school run,fixed
+Thu-W2,15:30,20:00,"Pick up kids, homework, dinner",fixed
+Thu-W2,10:00,12:00,Dentist and pharmacy,fixed
+Thu-W2,09:00,09:45,Gym,done
+Thu-W2,21:00,22:00,English study,planned-skipped
+Thu-W2,22:30,23:00,Reading 30 min,planned-skipped
+Thu-W2,21:30,23:15,TV and phone on the sofa,fixed
+Thu-W2,22:45,23:59,Bed,fixed
+Fri-W2,05:45,06:15,Wake up and breakfast,fixed
+Fri-W2,06:15,07:00,Bus to work,fixed
+Fri-W2,07:00,19:30,Shift at the restaurant kitchen,fixed
+Fri-W2,19:30,20:15,Bus home,fixed
+Fri-W2,20:30,21:30,Gym,planned-skipped
+Fri-W2,21:00,22:00,English study,planned-skipped
+Fri-W2,22:30,23:00,Reading 30 min,planned-skipped
+Fri-W2,21:30,23:15,TV and phone on the sofa,fixed
+Fri-W2,23:15,23:59,Bed,fixed
+Sat-W2,10:00,12:30,Kids football,fixed
+Sat-W2,13:30,15:30,Family lunch at in-laws,fixed
+Sat-W2,16:00,18:00,YouTube: filming,planned-skipped
+Sat-W2,22:30,23:00,Reading 30 min,planned-skipped
+Sat-W2,21:30,23:15,TV and phone on the sofa,fixed
+Sat-W2,23:15,23:59,Bed,fixed
+Sun-W2,11:00,18:00,"Family day (park, lunch, visit to parents)",fixed
+Sun-W2,22:30,23:00,Reading 30 min,planned-skipped
+Sun-W2,23:15,23:59,Bed,fixed

@@ -1,0 +1,15 @@
+{
+  "name": "acme-forms",
+  "version": "2.4.0",
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "eslint src",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "semdynamo",
+  "version": "1.2.0",
+  "description": "Re-plan a roadmap, backlog or estimate for AI coding agents by measuring the checks a project really has (tests, CI, previews, flags, revert history). Use when the user says \"how long will this take with an agent?\", \"re-plan this roadmap for agents\", \"how ambitious can we be with AI?\", \"we want to ship 50 backlog items with agents\", even if they only paste a plan or an estimate. Do not use for debugging code, writing a feature or choosing a model.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/002-osmani/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "planning",
+    "verification",
+    "backlog",
+    "estimation"
+  ]
+}

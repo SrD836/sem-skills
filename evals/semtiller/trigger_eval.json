@@ -1,0 +1,90 @@
+[
+  {
+    "query": "I'm scared AI will take my job. Should I quit and start my own business?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is my career safe from AI? I'm an accountant with 19 years of experience.",
+    "should_trigger": true
+  },
+  {
+    "query": "I read a viral thread that says I need to become unemployable and build a personal brand. Should I?",
+    "should_trigger": true
+  },
+  {
+    "query": "Everyone says AI will replace half of white-collar jobs in five years. What should I do with my career?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I spend 1,490 euros on a course that says AI consultants earn 8,000 euros a month?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to quit my marketing job to build an audience and sell coaching because of AI. Can you review my plan?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it worth joining a paid creator community at 75% off that ends tonight?",
+    "should_trigger": true
+  },
+  {
+    "query": "My cousin says my profession will be gone in five years. Is that true? What do I do?",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is a thread about how to make 20k a month with AI and a personal brand. Is it legit?",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm a graduate with no job offers and I think AI is the reason. Should I start something of my own instead?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I leave my stable job to go independent before AI takes it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which jobs will AI replace first and should I change careers now?",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix the failing unit test in my payments service.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a Python script that renames all the photos in a folder by date.",
+    "should_trigger": false
+  },
+  {
+    "query": "Which index fund should I buy with 10,000 euros?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I calculate my tax if I become self-employed in Spain next year?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this research paper on transformer architectures.",
+    "should_trigger": false
+  },
+  {
+    "query": "Give me a weekly study plan for the SQL certification exam.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a LinkedIn post announcing my promotion.",
+    "should_trigger": false
+  },
+  {
+    "query": "Re-plan our roadmap now that our team uses coding agents.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the best way to negotiate a salary raise at my current job?",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a cover letter for a data analyst position.",
+    "should_trigger": false
+  }
+]

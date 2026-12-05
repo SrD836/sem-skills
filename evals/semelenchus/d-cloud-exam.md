@@ -1,0 +1,1 @@
+I want to pass the AWS Solutions Architect Associate exam on 15 March 2027. Today is 11 January 2027 and I can study 6 hours a week. So far I have watched a 25-hour video course over 4 weeks and taken notes. I have not done any practice questions, and a 65-question practice test I bought is still unopened. Make me a study plan.

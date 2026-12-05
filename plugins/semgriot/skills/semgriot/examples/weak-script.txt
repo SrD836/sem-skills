@@ -1,0 +1,9 @@
+# A 36-second video for a ceramics workshop, first draft. Used to test beats.py.
+LOGLINE: We are a family workshop in Valencia that makes handmade ceramic mugs, and we would like you to see how we make them and why they are special and also that you can order them on our site.
+PRODUCT: mug, mugs, Arcilla
+[0:00-0:03] Arcilla mugs are handmade in Valencia since 1998.
+[0:03-0:09] And then we prepare the clay in the workshop, and then we shape it on the wheel, and then we cut the base. {S:crack}
+[0:09-0:15] Also, here is the kiln, which we load every Tuesday.
+[0:15-0:21] Then Marta glazes each mug by hand.
+[0:21-0:27] Then Marta glazes each mug by hand, one by one.
+[0:27-0:36] And finally you can order yours at our website today only.

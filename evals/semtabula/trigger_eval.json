@@ -1,0 +1,22 @@
+[
+  {"query": "I have a vague idea about whether to rewrite our billing system and I cannot get my thoughts straight. Can you help me think it through by writing?", "should_trigger": true},
+  {"query": "Here is a rambling dump of my notes on why our team is slow. Turn it into something that clarifies what I actually think.", "should_trigger": true},
+  {"query": "I do not know what I think about moving to a four-day week. Help me work it out on paper.", "should_trigger": true},
+  {"query": "Our team lead used an AI to write a 6-page memo. How do I tell whether anyone actually thought it through?", "should_trigger": true},
+  {"query": "I keep waiting for inspiration to write my essay and never do. Set up a writing routine for me.", "should_trigger": true},
+  {"query": "Review my design doc and tell me whether the reasoning is real or just looks good.", "should_trigger": true},
+  {"query": "How can I use writing to figure out a decision I cannot make?", "should_trigger": true},
+  {"query": "I need to turn my fuzzy intuition about our architecture into a clear position. Where do I start?", "should_trigger": true},
+  {"query": "My first drafts are so bad I delete them. How do I get from a mess to a clear argument?", "should_trigger": true},
+  {"query": "Help me test the claims in my notes before I send the proposal.", "should_trigger": true},
+  {"query": "Write me a LinkedIn post announcing our new feature.", "should_trigger": false},
+  {"query": "Summarize this 20-page report in five bullet points.", "should_trigger": false},
+  {"query": "Fix the typos in this email and make it sound friendlier.", "should_trigger": false},
+  {"query": "What is the capital of Australia?", "should_trigger": false},
+  {"query": "Write the product description for our new coffee grinder.", "should_trigger": false},
+  {"query": "Translate this paragraph into Spanish.", "should_trigger": false},
+  {"query": "Help me journal about how I feel after a hard week.", "should_trigger": false},
+  {"query": "Refactor this Python function to use a dictionary.", "should_trigger": false},
+  {"query": "Create a 12-month content calendar for our brand's Instagram.", "should_trigger": false},
+  {"query": "Proofread my cover letter for grammar mistakes.", "should_trigger": false}
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "query": "I want to change my life this year but every resolution I make falls apart by February. Where do I even start?",
+    "should_trigger": true
+  },
+  {
+    "query": "My New Year's resolutions never last. Here are my goals and my calendar for the last two weeks, can you tell me what is going wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "I keep procrastinating on the things that matter to me and I don't know why. Help me figure it out.",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me plan my year. I have too many goals and I always give up.",
+    "should_trigger": true
+  },
+  {
+    "query": "I feel stuck. I did a one-day 'reset' exercise from a viral article. Here are my answers. What do they mean?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can I really fix my whole life in a day like that Dan Koe article says?",
+    "should_trigger": true
+  },
+  {
+    "query": "Here are my journal answers about what I want. Help me turn them into something I can actually do.",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm 'the kind of person who gives up'. How do I change who I am?",
+    "should_trigger": true
+  },
+  {
+    "query": "Look at my calendar for the last two weeks and tell me why I never do the things I say I want to do.",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to quit my dead-end routine and start over. Where do I begin without making it a fantasy?",
+    "should_trigger": true
+  },
+  {
+    "query": "I plan big every January and nothing sticks. What am I doing wrong?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review my goals list and tell me which ones to drop.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix this bug in my habit tracker app: the streak counter resets at midnight UTC.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SMART goals template for my team's quarterly OKRs.",
+    "should_trigger": false
+  },
+  {
+    "query": "I have been feeling hopeless for weeks and I don't want to be here anymore.",
+    "should_trigger": false
+  },
+  {
+    "query": "Should I quit my job and put my savings into crypto?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarise the book Atomic Habits in 10 bullet points.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a 12-week marathon training plan for me.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a company strategy for entering the Spanish market.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this paragraph about habits into Spanish.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the capital of Australia?",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a database schema for a to-do list app.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a motivational speech for my team before the product launch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Is it legal to break my lease to move cities for a job?",
+    "should_trigger": false
+  }
+]

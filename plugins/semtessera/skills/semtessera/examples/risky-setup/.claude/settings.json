@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": ["Bash(*)", "WebFetch", "Bash(git push:*)", "Read"]
+  },
+  "enableAllProjectMcpServers": true
+}

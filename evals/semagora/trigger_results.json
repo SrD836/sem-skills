@@ -1,0 +1,214 @@
+[
+ {
+  "consulta": "My cofounder and I are building a window-cleaning robot for office towers. Do we sell units to cleaning companies, or do we run the cleaning ourselves and charge per floor? We think the margin is better if we run it.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semagora:semagora"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "My cofounder and I are building a window-cleaning robot for office towers. Do we sell units to cleaning companies, or do we run the cleaning ourselves and charge per floor? We think the margin is better if we run it.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semagora:semagora"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "My cofounder and I are building a window-cleaning robot for office towers. Do we sell units to cleaning companies, or do we run the cleaning ourselves and charge per floor? We think the margin is better if we run it.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semagora:semagora"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "A vendor wants to charge us 1.80 per parcel sorted by their robot arms, pay per outcome, no minimum. We use 3 to 4 people for that today. Is the price fair?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semagora:semagora"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "A vendor wants to charge us 1.80 per parcel sorted by their robot arms, pay per outcome, no minimum. We use 3 to 4 people for that today. Is the price fair?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semagora:semagora"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "A vendor wants to charge us 1.80 per parcel sorted by their robot arms, pay per outcome, no minimum. We use 3 to 4 people for that today. Is the price fair?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semagora:semagora"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Our B2B app charges 20 dollars per seat per month with 400 customers and 3 percent churn. Should we move to 25 or offer three tiers?",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Our B2B app charges 20 dollars per seat per month with 400 customers and 3 percent churn. Should we move to 25 or offer three tiers?",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Our B2B app charges 20 dollars per seat per month with 400 customers and 3 percent churn. Should we move to 25 or offer three tiers?",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "My cofounder and I are building a window-cleaning robot for office towers. Do we sell units to cleaning companies, or do we run the cleaning ourselves and charge per floor? We think the margin is better if we run it.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "My cofounder and I are building a window-cleaning robot for office towers. Do we sell units to cleaning companies, or do we run the cleaning ourselves and charge per floor? We think the margin is better if we run it.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "My cofounder and I are building a window-cleaning robot for office towers. Do we sell units to cleaning companies, or do we run the cleaning ourselves and charge per floor? We think the margin is better if we run it.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "A vendor wants to charge us 1.80 per parcel sorted by their robot arms, pay per outcome, no minimum. We use 3 to 4 people for that today. Is the price fair?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "A vendor wants to charge us 1.80 per parcel sorted by their robot arms, pay per outcome, no minimum. We use 3 to 4 people for that today. Is the price fair?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [
+   "semagora:assess"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "A vendor wants to charge us 1.80 per parcel sorted by their robot arms, pay per outcome, no minimum. We use 3 to 4 people for that today. Is the price fair?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Our B2B app charges 20 dollars per seat per month with 400 customers and 3 percent churn. Should we move to 25 or offer three tiers?",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Our B2B app charges 20 dollars per seat per month with 400 customers and 3 percent churn. Should we move to 25 or offer three tiers?",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Our B2B app charges 20 dollars per seat per month with 400 customers and 3 percent churn. Should we move to 25 or offer three tiers?",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ }
+]

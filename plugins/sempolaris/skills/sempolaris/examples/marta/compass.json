@@ -1,0 +1,99 @@
+{
+  "person": "Marta (invented example, not a real person)",
+  "week_hours_free": 16,
+  "slack_share": 0.2,
+  "values": [
+    {
+      "id": "v1",
+      "name": "Keep learning something hard",
+      "statement": "I want my weeks to include learning something difficult and making something I can show.",
+      "rules": [
+        {
+          "id": "r1",
+          "action": "Study Dutch",
+          "cadence": "3x/week",
+          "minutes": 25,
+          "cue": "after dinner, at the kitchen table, phone left in the bedroom",
+          "swap": "one episode of a series",
+          "minimum_minutes": 5,
+          "minimum": "five minutes of flashcards"
+        },
+        {
+          "id": "r2",
+          "action": "Work on the small website project",
+          "cadence": "weekly",
+          "minutes": 90,
+          "cue": "Saturday 10:00, library desk",
+          "swap": "Saturday morning scrolling in bed",
+          "minimum_minutes": 20,
+          "minimum": "write down the next step and fix one small thing"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "name": "Be present with people close to me",
+      "statement": "I want the people close to me to hear from me and to have my attention when we are together.",
+      "rules": [
+        {
+          "id": "r3",
+          "action": "Call a friend or a relative",
+          "cadence": "2x/week",
+          "minutes": 30,
+          "cue": "walking home on Tuesday and Thursday",
+          "swap": "the podcast on that walk",
+          "minimum_minutes": 10,
+          "minimum": "a ten-minute call, or a voice message"
+        },
+        {
+          "id": "r4",
+          "action": "Sunday lunch with phones in another room",
+          "cadence": "weekly",
+          "minutes": 90,
+          "cue": "Sunday 14:00 at the table",
+          "swap": "doing laundry while eating",
+          "minimum_minutes": 30,
+          "minimum": "the first thirty minutes, phones away"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "name": "Look after my body",
+      "statement": "I want to move my body in a way that I can keep doing for decades.",
+      "rules": [
+        {
+          "id": "r5",
+          "action": "Strength session",
+          "cadence": "2x/week",
+          "minutes": 45,
+          "cue": "Monday and Thursday 07:00, before work",
+          "swap": "thirty extra minutes of sleep and the morning news",
+          "minimum_minutes": 15,
+          "minimum": "one set of each of three exercises at home"
+        },
+        {
+          "id": "r6",
+          "action": "Walk after lunch",
+          "cadence": "weekdays",
+          "minutes": 15,
+          "cue": "right after lunch, leaving the office with the team",
+          "swap": "checking email at the desk",
+          "minimum_minutes": 5,
+          "minimum": "walk to the corner and back"
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "value": "v1",
+      "outcome": "Pass the A2 Dutch exam",
+      "deadline": "2027-03-15",
+      "measure": "score on a weekly mock test, pass mark 60%",
+      "feedback": "a mock test every Sunday, score written in the log note",
+      "commitment": "exam fee paid and the date booked"
+    }
+  ]
+}

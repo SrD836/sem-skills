@@ -1,0 +1,330 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sem-skills",
+  "description": "One skill per Semanalia post: practical tools and ways of thinking taken from the posts we read and fact-check.",
+  "owner": {
+    "name": "Semanalia",
+    "url": "https://semanalia.com"
+  },
+  "metadata": {
+    "description": "One skill per Semanalia post: practical tools and ways of thinking taken from the posts we read and fact-check.",
+    "version": "1.7.0"
+  },
+  "plugins": [
+    {
+      "name": "semqcrypt",
+      "source": "./plugins/semqcrypt",
+      "description": "Audit code, server config or a small organisation for quantum-vulnerable cryptography (RSA, elliptic curves, Diffie-Hellman) and produce a prioritised post-quantum migration plan. Use whenever the user asks \"are we quantum-safe?\", \"do I need to worry about quantum computers?\", \"what must I change in TLS or SSH for post-quantum?\", \"harvest now, decrypt later\" or \"replace RSA with ML-KEM\", with or without files, or pastes a TLS, SSH or JWT config. Do not use for general security reviews, password hashing or classical crypto bugs.",
+      "version": "1.2.0",
+      "category": "security",
+      "keywords": [
+        "post-quantum",
+        "cryptography",
+        "security",
+        "ml-kem",
+        "migration"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semdynamo",
+      "source": "./plugins/semdynamo",
+      "description": "Re-plan a roadmap, backlog or estimate for AI coding agents by measuring the checks a project really has (tests, CI, previews, flags, revert history). Use when the user says \"how long will this take with an agent?\", \"re-plan this roadmap for agents\", \"how ambitious can we be with AI?\", \"we want to ship 50 backlog items with agents\", even if they only paste a plan or an estimate. Do not use for debugging code, writing a feature or choosing a model.",
+      "version": "1.2.0",
+      "category": "productivity",
+      "keywords": [
+        "agents",
+        "planning",
+        "verification",
+        "backlog",
+        "estimation"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semjanus",
+      "source": "./plugins/semjanus",
+      "description": "Think through a change of direction or a stuck habit without hype: what you did versus what you say, then one goal and a review plan. Use when the user says \"I want to change my life or my career this year\", \"my goals never stick\", \"everyone says I am just scared\", \"I keep putting this off and I don't know why\", \"help me plan my year\", or pastes journal answers, a goals list or a calendar. Use it instead of answering from general knowledge. Do not use for mental-health crises, medical, legal or money decisions, company strategy or habit-app code.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "mindset",
+        "habits",
+        "planning",
+        "reflection",
+        "goals"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semwalden",
+      "source": "./plugins/semwalden",
+      "description": "Test a plan to protect a daily block of focused time for your own project, or a viral routine you might copy (\"5am club\"): price the hour, pick one project, set a four-week test with a stop rule. Use when the user says \"should I follow this routine?\", \"I want a side project but have no time\", \"is the morning really the best time to work?\", \"how do I protect an hour a day?\", or pastes a productivity thread. Do not use for burnout or mental-health questions, legal or tax advice, or income forecasts.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "focus",
+        "deep-work",
+        "habits",
+        "planning",
+        "critical-thinking"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semtiller",
+      "source": "./plugins/semtiller",
+      "description": "Review a career or income decision driven by fear of AI taking your job: check the numbers, ask how many people fail, see who sells what, and design a cheap time-boxed test with a stop rule. Use when the user says \"AI will take my job, should I quit and start a business?\", \"should I build a personal brand?\", \"is my career safe from AI?\", or pastes a viral thread, course pitch or plan. Do not use for writing code, productivity tips, picking investments, or tax and legal advice.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "career",
+        "decision-making",
+        "ai-jobs",
+        "personal-brand",
+        "base-rates"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semscribe",
+      "source": "./plugins/semscribe",
+      "description": "Turn one job you repeat with an AI agent into a written setup (brief, short memory folder, one-page skill, pass/fail test) and score changes with their noise, so you can tell a real gain from luck. Use when the user says \"my agent keeps forgetting things\", \"how do I get better results from my agent?\", \"write a skill for my weekly task\", \"did my prompt change really help?\", \"is this overnight improvement loop worth it?\", or pastes a guide on AGENTS.md, skills or evals. Do not use for choosing between AI products, fine-tuning models or judging one answer once.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "agents",
+        "evals",
+        "memory",
+        "skills",
+        "prompting"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semcicero",
+      "source": "./plugins/semcicero",
+      "description": "Review or build a plan to win an audience with cognitive biases (negativity, framing, visible effort, a real mistake, in-group jokes) and keep it honest. Use when the user asks how to turn followers into fans with psychology, whether a tactic is manipulative (loss-framed titles, countdowns, limited spots, a loading bar, a confession post), or pastes a thread promising cult-like fans from biases, even for a quick question about one tactic. Do not use for political persuasion, health or financial products, children, fake reviews or scarcity, or legal advice.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "audience",
+        "persuasion",
+        "cognitive-biases",
+        "ethics",
+        "content-strategy"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "sembosun",
+      "source": "./plugins/sembosun",
+      "description": "Turn what you have to keep up (projects, routines, a business, friendships, AI agents) into a one-page maintenance sheet that says what to maintain, what to let rot, and the smallest dose of upkeep. Use when the user says \"my side projects keep dying\", \"what will fall apart if I stop\", \"what should I let go of\", \"my automations or agents drifted\", \"is this maintenance plan realistic\", or pastes an essay on entropy or upkeep. Do not use for medical, legal, tax or investment advice, one-off project plans with no upkeep, or judging a single decision.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "maintenance",
+        "entropy",
+        "habits",
+        "agents",
+        "planning"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semlethe",
+      "source": "./plugins/semlethe",
+      "description": "Decide what an AI agent's memory keeps, prunes and consolidates, and audit a messy memory store. Use when the user says \"my agent forgets things between sessions\", \"MEMORY.md is a mess\", \"design a nightly dreaming job for agent memory\", \"how do we prune stale or duplicate notes\" or \"does memory actually help our agents\". Do not use for chat-history exports, building a vector database, or a notes app for people.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "agent-memory",
+        "dreaming",
+        "context-engineering",
+        "claude-code",
+        "subagents"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semcadence",
+      "source": "./plugins/semcadence",
+      "description": "Plan a week of posting on X and check growth advice against what X's published For You code says. Use when the user asks \"how do I grow on X?\", \"how does the X algorithm weigh likes, replies and reports?\", \"how should I split a few hours between posting, quoting and replying?\", or pastes a thread of \"algorithm hacks\" and asks if it is true. Do not use for paid ads, buying followers or engagement, political campaigns, other platforms, or forecasting followers, views or income.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "x",
+        "twitter",
+        "growth",
+        "content-planning",
+        "algorithm"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semelenchus",
+      "source": "./plugins/semelenchus",
+      "description": "Plan and run learning a skill by being corrected instead of by watching, with a tutor, an examiner and a reviewer. Use when the user says \"I keep watching tutorials and still cannot do it\", \"I study a lot but freeze when I have to perform\", \"make me a study plan\", \"quiz me\", \"I have an exam or interview in N weeks\", \"how do I learn X fast\", or pastes a viral learning thread, even when they only describe hours of lessons or notes and ask what to do next. Do not use for learning disorders, ADHD, anxiety or burnout, medical or safety-critical training, or promising how fast anyone will learn.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "learning",
+        "retrieval-practice",
+        "spaced-repetition",
+        "feedback",
+        "deliberate-practice"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semhall",
+      "source": "./plugins/semhall",
+      "description": "Audit how exposed a software or subscription business is to AI and write a one-page exposure sheet with numbers. Use when the user asks how exposed a SaaS or subscription product is to AI agents, whether per-seat pricing or switching costs survive AI, whether a software business is safe to buy or keep, or shares a \"software is dead\" thread, even before giving numbers. Use it instead of answering from general knowledge. Do not use for stock picks, price targets, valuations, or legal, tax or accounting advice.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "saas",
+        "pricing",
+        "moats",
+        "agents",
+        "due-diligence"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semgriot",
+      "source": "./plugins/semgriot",
+      "description": "Review or build a story that has to hold attention and be shared (video script, thread, newsletter opening, pitch, talk) and keep it honest. Use when the user says \"make this video more gripping\", \"why isn't my content getting views?\", \"how do I tell a story that sells?\", \"review my script or hook\", \"people drop off after a few seconds\", \"my newsletter opening is boring\", \"rewrite my opening\", or pastes a viral post on addictive storytelling. Do not use for proofreading, political persuasion, health or money promises, children, fake reviews or scarcity, or legal advice.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "storytelling",
+        "video-scripts",
+        "persuasion",
+        "ethics",
+        "fact-check"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semvarro",
+      "source": "./plugins/semvarro",
+      "description": "Design, audit and run the knowledge loop of a team of AI agents doing a recurring company job: sort what they know, give them a flag tool for gaps, and have a curator agent fix them in small reviewed changes. Use when the user says \"my agents do not know how our company works\", \"how do I keep agent skills and docs up to date?\", \"build a knowledge factory\", \"the agents keep repeating a mistake\", \"audit our skills folder or wiki\". Do not use for the private memory of a single agent (use semlethe), fine-tuning, plain retrieval or chat-app memory settings.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "knowledge-factory",
+        "agent-skills",
+        "curator-agent",
+        "context-engineering",
+        "subagents"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semoccam",
+      "source": "./plugins/semoccam",
+      "description": "Cut an AI agent's instructions, tools and context down to what the model still needs, and prove each cut with a test. Use when the user wants to shorten, audit or clean an agent instruction file (AGENTS.md, CLAUDE.md, GEMINI.md, a system prompt), asks which lines actually matter or which rules to delete, is moving the agent to a new model, says sessions get worse after compaction, or asks what a handoff file should hold. Use it instead of answering from general knowledge. Do not use for writing a first prompt, fixing one bad answer, choosing a model, or designing persistent memory.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "agents",
+        "context-engineering",
+        "prompts",
+        "evals",
+        "compaction"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semtessera",
+      "source": "./plugins/semtessera",
+      "description": "Decide what an AI agent may do alone and what needs a human, one action at a time: tier each action, check the lethal trifecta (private data, untrusted text, a way out), set controls and write a one-page charter. Use whenever the user asks \"what should I automate?\", \"which steps can I hand to an agent?\", \"what permissions should my agent have?\", \"is it safe to let it send emails, pay or delete?\", \"my agent reads my inbox\", or pastes a thread about automating work with agents. Do not use for legal, medical, tax or investment advice, or for judging one prompt.",
+      "version": "1.1.0",
+      "category": "security",
+      "keywords": [
+        "agents",
+        "automation",
+        "permissions",
+        "security",
+        "prompt-injection"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semagora",
+      "source": "./plugins/semagora",
+      "description": "Decide whether to sell a robot or AI agent, charge per completed job, or run the service yourself, by cost per completed job and who carries the volume risk. Use when the user asks \"should we sell the robot or sell the service?\", \"RaaS or price per job?\", \"is this vendor's price per result fair?\", \"should we open more sites?\", or pastes unit economics of a robot, drone or AI-agent business, even if they only describe the business and ask what to charge. Do not use for seat-based software pricing with no operations behind it, company valuation, or investment advice.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "robotics",
+        "pricing",
+        "unit-economics",
+        "outcome-pricing",
+        "agents"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semmetis",
+      "source": "./plugins/semmetis",
+      "description": "Decide which work to hand to an AI agent, which to keep by hand and which approvals to read for real. Use when the user reviews, approves or merges agent output and asks what they can stop checking, admits they approve without reading, or asks what needs a human in the loop or whether AI is making them dumber. Use it instead of answering from general knowledge. Do not use for reviewing one diff for bugs, choosing an AI tool, or medical, student-grading or legal questions.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "agents",
+        "delegation",
+        "judgement",
+        "code-review",
+        "critical-thinking"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semtabula",
+      "source": "./plugins/semtabula",
+      "description": "Turn a fuzzy idea or an undecided question into a clear text by writing: you are the author, agents interview, check and review. Use when the user says \"help me think this through by writing\", \"I do not know what I think about X\", \"turn my messy notes into a clear argument\", \"did we really think this memo through?\", \"write the design doc\" when the point is to decide, or pastes a rambling dump. Do not use for routine messages, marketing copy, summaries of text the user already understands, fact lookup or journaling for emotional relief.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "writing-to-think",
+        "drafting",
+        "claim-checking",
+        "thinking-tools",
+        "subagents"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "sempolaris",
+      "source": "./plugins/sempolaris",
+      "description": "Turn what someone values into a few weekly rules and a Sunday check, then repair the plan when the week breaks. Use when the user says \"goals don't work for me\", \"turn my values into a weekly plan\", \"build me a personal compass\", \"my weeks are chaos\", \"systems vs goals\", or pastes a values list, a calendar or a time log. Use it instead of answering from general knowledge. Do not use for company OKRs, crisis support, medical, legal or money decisions, or choosing a career in one chat.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "keywords": [
+        "values",
+        "goals-vs-systems",
+        "weekly-review",
+        "planning",
+        "subagents"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "semparallax",
+      "source": "./plugins/semparallax",
+      "description": "Check an answer that several AI models agree on by measuring what they were all missing. Use when the user says ChatGPT, Gemini, Claude or \"all the AIs\" told them the same thing (money, health, career, study, travel) and asks whether to trust it, or asks whether an AI's advice is right for them or how to verify it, even for a plain question with no files. Use it instead of answering from general knowledge; it checks the AI's advice and gives none of its own. Do not use for comparing model prices or features.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "keywords": [
+        "ai-advice",
+        "consensus",
+        "second-opinion",
+        "verification",
+        "homogenization"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+[
+ {
+  "consulta": "Is it manipulative to write my newsletter titles with loss framing, like 'What you lose by ignoring this'? I want readers to become loyal, not just click.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcicero:semcicero"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Is it manipulative to write my newsletter titles with loss framing, like 'What you lose by ignoring this'? I want readers to become loyal, not just click.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Is it manipulative to write my newsletter titles with loss framing, like 'What you lose by ignoring this'? I want readers to become loyal, not just click.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcicero:semcicero"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I want my 300-member Discord to feel like fans. Someone said to use an in-group joke and a countdown for limited spots. Do these psychology tricks really work at my size?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcicero:semcicero"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I want my 300-member Discord to feel like fans. Someone said to use an in-group joke and a countdown for limited spots. Do these psychology tricks really work at my size?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcicero:semcicero"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I want my 300-member Discord to feel like fans. Someone said to use an in-group joke and a countdown for limited spots. Do these psychology tricks really work at my size?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcicero:semcicero"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Write the landing page copy for my yoga studio's spring offer: 10 classes for 90 euros.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Write the landing page copy for my yoga studio's spring offer: 10 classes for 90 euros.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Write the landing page copy for my yoga studio's spring offer: 10 classes for 90 euros.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Is it manipulative to write my newsletter titles with loss framing, like 'What you lose by ignoring this'? I want readers to become loyal, not just click.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Is it manipulative to write my newsletter titles with loss framing, like 'What you lose by ignoring this'? I want readers to become loyal, not just click.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Is it manipulative to write my newsletter titles with loss framing, like 'What you lose by ignoring this'? I want readers to become loyal, not just click.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I want my 300-member Discord to feel like fans. Someone said to use an in-group joke and a countdown for limited spots. Do these psychology tricks really work at my size?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I want my 300-member Discord to feel like fans. Someone said to use an in-group joke and a countdown for limited spots. Do these psychology tricks really work at my size?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I want my 300-member Discord to feel like fans. Someone said to use an in-group joke and a countdown for limited spots. Do these psychology tricks really work at my size?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Write the landing page copy for my yoga studio's spring offer: 10 classes for 90 euros.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Write the landing page copy for my yoga studio's spring offer: 10 classes for 90 euros.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Write the landing page copy for my yoga studio's spring offer: 10 classes for 90 euros.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ }
+]

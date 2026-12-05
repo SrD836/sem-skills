@@ -1,0 +1,18 @@
+{
+  "name": "semtessera",
+  "version": "1.1.0",
+  "description": "Decide what an AI agent may do alone and what needs a human, one action at a time: tier each action, check the lethal trifecta (private data, untrusted text, a way out), set controls and write a one-page charter. Use whenever the user asks \"what should I automate?\", \"which steps can I hand to an agent?\", \"what permissions should my agent have?\", \"is it safe to let it send emails, pay or delete?\", \"my agent reads my inbox\", or pastes a thread about automating work with agents. Do not use for legal, medical, tax or investment advice, or for judging one prompt.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/021-automate-anything-with-agents/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "automation",
+    "permissions",
+    "security",
+    "prompt-injection"
+  ]
+}

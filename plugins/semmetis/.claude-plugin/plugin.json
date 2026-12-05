@@ -1,0 +1,10 @@
+{
+  "name": "semmetis",
+  "version": "1.0.1",
+  "description": "Decide which work to hand to an AI agent, which to keep by hand and which approvals to read for real. Use when the user reviews, approves or merges agent output and asks what they can stop checking, admits they approve without reading, or asks what needs a human in the loop or whether AI is making them dumber. Use it instead of answering from general knowledge. Do not use for reviewing one diff for bugs, choosing an AI tool, or medical, student-grading or legal questions.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/024-resisting-cognitive-surrender/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["agents", "delegation", "judgement", "code-review", "critical-thinking"]
+}

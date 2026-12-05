@@ -1,0 +1,22 @@
+[
+  { "query": "Can you review my 30-second TikTok script? I want people to watch to the end and share it.", "should_trigger": true },
+  { "query": "Why do my videos get 300 views while other brands in my niche get millions? Here are my last three scripts.", "should_trigger": true },
+  { "query": "I read a viral article on the psychology behind addictive storytelling. Is any of it actually true?", "should_trigger": true },
+  { "query": "Help me write the opening of my newsletter as a story that makes people want to read on and click.", "should_trigger": true },
+  { "query": "Is it manipulative to open a video with a question and hold the answer until the end?", "should_trigger": true },
+  { "query": "My boss wants a countdown and a customer testimonial in our launch video. Can you check the script for anything dodgy?", "should_trigger": true },
+  { "query": "Make a pitch for my startup that tells a story instead of listing features, and tell me if the claims hold up.", "should_trigger": true },
+  { "query": "How do I use storytelling in my marketing without lying to people?", "should_trigger": true },
+  { "query": "Give me a hook for a video about my bakery that will stop the scroll in the first 2 seconds.", "should_trigger": true },
+  { "query": "Plan 6 weeks of short videos for my app and tell me how many views I can expect if I follow the five steps.", "should_trigger": true },
+  { "query": "Write a 500-word short story about a lighthouse keeper.", "should_trigger": false },
+  { "query": "Summarize the plot of Hamlet for a high-school class.", "should_trigger": false },
+  { "query": "What is the best camera for filming short videos on a budget?", "should_trigger": false },
+  { "query": "Fix the bug in my Python script that crashes when the file is empty.", "should_trigger": false },
+  { "query": "Translate this paragraph of my contract into English.", "should_trigger": false },
+  { "query": "Explain what narrative transportation means in psychology, for my university essay.", "should_trigger": false },
+  { "query": "Write a persuasive speech for a political candidate about the new tax law.", "should_trigger": false },
+  { "query": "Make an ad for a pill that cures anxiety in a week and tell people to hurry because stock is limited.", "should_trigger": false },
+  { "query": "Help me schedule my posts for next week on three platforms.", "should_trigger": false },
+  { "query": "Which animation software should I learn for a motion graphics job?", "should_trigger": false }
+]

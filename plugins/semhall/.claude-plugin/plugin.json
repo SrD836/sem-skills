@@ -1,0 +1,10 @@
+{
+  "name": "semhall",
+  "version": "1.1.0",
+  "description": "Audit how exposed a software or subscription business is to AI and write a one-page exposure sheet with numbers. Use when the user asks how exposed a SaaS or subscription product is to AI agents, whether per-seat pricing or switching costs survive AI, whether a software business is safe to buy or keep, or shares a \"software is dead\" thread, even before giving numbers. Use it instead of answering from general knowledge. Do not use for stock picks, price targets, valuations, or legal, tax or accounting advice.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/012-software-starving-to-death/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["saas", "pricing", "moats", "agents", "due-diligence"]
+}

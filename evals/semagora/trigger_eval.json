@@ -1,0 +1,22 @@
+[
+  {"query": "We built a warehouse robot. Should we sell it to operators or run the fulfilment ourselves and charge per order?", "should_trigger": true},
+  {"query": "A vendor wants to charge us per completed pallet instead of selling robots. Is 2.90 a pallet a good deal against 3.60 today?", "should_trigger": true},
+  {"query": "Is robots-as-a-service better than outcome pricing for a drone delivery startup?", "should_trigger": true},
+  {"query": "Our board wants twelve new sites for our robot service. How do I decide when to expand?", "should_trigger": true},
+  {"query": "Help me compute the cost per completed job for a fleet of 20 floor-cleaning robots.", "should_trigger": true},
+  {"query": "Someone posted that the winners in robotics will operate the service and not sell machines. Can you check whether that holds?", "should_trigger": true},
+  {"query": "We run an AI agent service that resolves support tickets. Should we charge per resolved ticket or per seat, and what does it do to our margin?", "should_trigger": true},
+  {"query": "Is this per-outcome contract from an automation vendor fair? Here are the terms.", "should_trigger": true},
+  {"query": "What is full-stack robotics and why do investors like it?", "should_trigger": true},
+  {"query": "Review the unit economics of my autonomous mowing business.", "should_trigger": true},
+  {"query": "Write a pricing page for my project-management SaaS with three seat tiers.", "should_trigger": false},
+  {"query": "How do I value a robotics company for a funding round?", "should_trigger": false},
+  {"query": "Which robot vacuum should I buy for my flat?", "should_trigger": false},
+  {"query": "Explain how reinforcement learning is used to train robot arms.", "should_trigger": false},
+  {"query": "Draft a lease agreement for office space.", "should_trigger": false},
+  {"query": "Write a Python script that moves a robot arm along a path.", "should_trigger": false},
+  {"query": "What is the best way to price a freelance design service by the hour?", "should_trigger": false},
+  {"query": "Summarize this paper on autonomous vehicle safety statistics.", "should_trigger": false},
+  {"query": "Plan a marketing campaign for a new drone camera.", "should_trigger": false},
+  {"query": "Should I invest in Uber or DoorDash shares?", "should_trigger": false}
+]

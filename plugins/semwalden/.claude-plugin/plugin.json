@@ -1,0 +1,18 @@
+{
+  "name": "semwalden",
+  "version": "1.1.0",
+  "description": "Test a plan to protect a daily block of focused time for your own project, or a viral routine you might copy (\"5am club\"): price the hour, pick one project, set a four-week test with a stop rule. Use when the user says \"should I follow this routine?\", \"I want a side project but have no time\", \"is the morning really the best time to work?\", \"how do I protect an hour a day?\", or pastes a productivity thread. Do not use for burnout or mental-health questions, legal or tax advice, or income forecasts.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/005-dan-koe-deep-work/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "focus",
+    "deep-work",
+    "habits",
+    "planning",
+    "critical-thinking"
+  ]
+}

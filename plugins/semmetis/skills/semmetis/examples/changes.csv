@@ -1,0 +1,15 @@
+id,risk,lines,agent,title
+PR-101,low,12,y,Fix typo in footer
+PR-102,low,48,y,Update copy on pricing page
+PR-103,low,30,y,Bump patch version of linter
+PR-104,low,75,y,Rename helper functions
+PR-105,low,20,y,Add missing alt texts
+PR-106,medium,140,y,New export endpoint
+PR-107,medium,90,y,Cache invoice lookups
+PR-108,medium,210,y,Change retry policy for emails
+PR-109,medium,60,y,Add admin filter
+PR-110,high,85,y,Change refund calculation
+PR-111,high,320,y,Rotate session secret handling
+PR-112,low,520,y,Regenerate API client
+PR-113,medium,45,n,Human fix for locale bug
+PR-114,high,30,n,Human hotfix for payment webhook

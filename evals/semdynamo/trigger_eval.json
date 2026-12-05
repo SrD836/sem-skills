@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Our agent is only good for small stuff. How ambitious can we be with our roadmap?",
+    "should_trigger": true
+  },
+  {
+    "query": "We want to ship the top 50 backlog items next month with agents. How should we approach it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Re-plan this roadmap for AI agents.",
+    "should_trigger": true
+  },
+  {
+    "query": "My CTO read that agents can do 10x of our goals and wants us to plan for 10x next quarter. What should we do?",
+    "should_trigger": true
+  },
+  {
+    "query": "How long will this migration take if Claude Code does the coding?",
+    "should_trigger": true
+  },
+  {
+    "query": "We are stuck at about 2x with our coding agent. What is holding us back?",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is our Q1 estimate sheet. Which items can we compress with agents and which cannot?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should we build all these agent-made features at once or ship them gradually?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which checks should we build before asking the agent for bigger tasks?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it realistic to divide our estimates by 30 now that we use agents?",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix the failing test in tests/forms.test.js.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SQL query that returns the top 10 customers by revenue.",
+    "should_trigger": false
+  },
+  {
+    "query": "Which is better for coding, Claude or GPT?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write the sprint retrospective notes from this meeting transcript.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain the difference between a feature flag and a config value.",
+    "should_trigger": false
+  },
+  {
+    "query": "Refactor this function to remove the nested loops.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a job description for a senior backend engineer.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I set up GitHub Actions to run npm test?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this article about AI productivity for my newsletter.",
+    "should_trigger": false
+  },
+  {
+    "query": "Estimate the cloud cost of running this service for a year.",
+    "should_trigger": false
+  }
+]

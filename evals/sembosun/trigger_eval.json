@@ -1,0 +1,22 @@
+[
+  {"query": "What will fall apart in my small business if I stop paying attention to it for three months?", "should_trigger": true},
+  {"query": "My side projects keep dying after the first month. Help me decide which ones to keep maintaining.", "should_trigger": true},
+  {"query": "Here is an essay that says everything decays unless you keep up the upkeep. Is it right?", "should_trigger": true},
+  {"query": "Our AI agents and cron jobs haven't been reviewed in nine months. Audit what's rotting.", "should_trigger": true},
+  {"query": "Is my maintenance routine realistic? I plan 12 hours a week of upkeep and have 8.", "should_trigger": true},
+  {"query": "I keep signing up for subscriptions and projects and then forgetting them. What should I let go of?", "should_trigger": true},
+  {"query": "How do I set up a quarterly review of my checklists and automations so they don't go stale?", "should_trigger": true},
+  {"query": "What's the smallest amount of gym, calls to friends and writing that keeps those things alive?", "should_trigger": true},
+  {"query": "Assume entropy: build me a maintenance sheet for my freelance business.", "should_trigger": true},
+  {"query": "Do a pre-mortem on starting a weekly podcast, thinking about upkeep.", "should_trigger": true},
+  {"query": "Write me a Python function that sorts a list of dates.", "should_trigger": false},
+  {"query": "Which health insurance plan should I buy?", "should_trigger": false},
+  {"query": "Translate this paragraph into Spanish.", "should_trigger": false},
+  {"query": "Plan the launch of my new product over the next six weeks.", "should_trigger": false},
+  {"query": "Explain the second law of thermodynamics to a ten-year-old.", "should_trigger": false},
+  {"query": "How do I fix a failing unit test in my repository?", "should_trigger": false},
+  {"query": "Compare two laptops for video editing.", "should_trigger": false},
+  {"query": "Should I invest my savings in index funds or bonds?", "should_trigger": false},
+  {"query": "Summarize this article about the history of the Roman Empire.", "should_trigger": false},
+  {"query": "Write a cover letter for a marketing job.", "should_trigger": false}
+]

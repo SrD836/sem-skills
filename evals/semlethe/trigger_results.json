@@ -1,0 +1,77 @@
+{
+  "skill": "semlethe",
+  "model": "claude-haiku (alias haiku)",
+  "date": "2026-12-05",
+  "runs_per_query": 1,
+  "method": "claude -p with all plugins of the repository loaded at once (--plugin-dir each, semferris excluded), --allowedTools Skill, --max-turns 3, --setting-sources empty, --strict-mcp-config, ENABLE_CLAUDEAI_MCP_SERVERS=false; fired = the Skill tool was called with this skill's name; plugin_fired also counts the plugin's slash command called through the Skill tool",
+  "note": "one sample per query: a sanity check, not a rate. 'before' = description published at commit 7b7b271; 'after' = final description of this version; 'after_variant_always_use' = an earlier wording (starting 'Always use this skill when') run the same day, kept to show the spread between wordings and runs.",
+  "results": [
+    {
+      "query": "Our coding agent keeps forgetting things between sessions, and the notes folder it writes has duplicates and stale facts. How should we decide what it saves and how do we prune it?",
+      "should_trigger": true,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semlethe:semlethe"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semlethe:semlethe"
+        ]
+      }
+    },
+    {
+      "query": "Design a nightly 'dreaming' job that consolidates my agent's memory files without losing the important decisions.",
+      "should_trigger": true,
+      "before": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semlethe:semlethe"
+        ]
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semlethe:semlethe"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semlethe:semlethe"
+        ]
+      }
+    },
+    {
+      "query": "Write a SQL query that removes duplicate rows from my notes table, keeping the newest one.",
+      "should_trigger": false,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after_variant_always_use": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      }
+    }
+  ]
+}

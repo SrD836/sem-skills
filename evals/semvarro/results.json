@@ -1,0 +1,20 @@
+{
+  "round": 3,
+  "independent": true,
+  "date": "2026-12-05",
+  "max": 8,
+  "haiku": {
+    "without": 3,
+    "with": 8
+  },
+  "sonnet": {
+    "without": 4,
+    "with": 8
+  },
+  "trigger": {
+    "should": 2,
+    "fired": 2,
+    "should_not": 1,
+    "false_fires": 0
+  }
+}

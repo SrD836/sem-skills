@@ -1,0 +1,13 @@
+task,mode,predicted_min,actual_min
+Add pagination to the orders list,agent,20,35
+Fix date parsing in the importer,agent,45,50
+Write the invoice PDF template,agent,30,75
+Rename a module and its imports,agent,60,55
+Update README examples,agent,15,20
+Port the cron jobs to the new scheduler,agent,90,160
+Add a health-check endpoint,agent,25,25
+Add rate limiting to the signup form,agent,40,60
+Fix flaky test in checkout,hand,60,70
+Review a teammate's migration,hand,30,28
+Design the retry policy,hand,90,100
+Write the release notes,hand,45,45

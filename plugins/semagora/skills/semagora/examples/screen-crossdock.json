@@ -1,0 +1,12 @@
+{
+  "name": "Regional cross-dock operator, ILLUSTRATIVE answers",
+  "note": "The cross-dock logic (fixed doors and trucks, throughput capped by shifts, more pallets earn more) is the post's example. The evidence lines are invented to show the format; replace them with your own.",
+  "tests": {
+    "labor_constraint": {"score": 2, "evidence": "Dock operators turn down night and weekend work for lack of crews (interviews with 6 operators, notes in file)."},
+    "fragmentation": {"score": 2, "evidence": "Regional carriers and 3PLs number in the hundreds; no operator above 3% of regional pallets (own estimate)."},
+    "slow_incumbents": {"score": 1, "evidence": "No operator we spoke to has robots on the floor; two have pilots."},
+    "throughput": {"score": 2, "evidence": "Doors and trucks sit idle at night; every extra pallet moved earns the per-pallet rate (operators' own statements, 4 of 6)."}
+  },
+  "external_cost_share": 0.15,
+  "capabilities": {"win_customers": true, "price_jobs": true, "finance_insure_fleet": true, "field_operations": false}
+}

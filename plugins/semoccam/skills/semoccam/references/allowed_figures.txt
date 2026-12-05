@@ -1,0 +1,9 @@
+# Figures the skill may quote without a marker. Everything else must be the user's own number, a sum shown in view, or "my estimate".
+# Each line: the numbers, then a # and the source. Full detail and limits in evidence.md.
+0.5 2 87 37 20 23 2.4 21 19 2.45 3.92 3.34 138 5694 12 60000   # ETH Zurich + LogicStar, Gloaguen et al., arXiv 2602.11988 v3: change in resolution rate (SWE-bench, CTXbench), p-values, cost, steps
+13.5 3.2 760 7.8 44.2 99.0 27.0 72.9 58 81 6.1 57.8 25.4 9.6  # Liu et al., CompactionBench preprint, Microsoft Azure Research and UIUC, Oct 2026
+162 287748 2451 873 65588 4382 574875 0.8 1470 28 220000 240000 250000 450000 41.9 17.7 6000 8500 16.6 47.5 2.5 2.3 2.55 31 232000 65 350000 113 500000 138 577000 145 600000  # LangWatch, one engineer, 2026-01-18 to 2026-08-01
+100 5000 500 1024 64  # Agent Skills specification (agentskills.io): metadata tokens, body tokens, lines, description and name limits
+80  # Shihipar (Anthropic), 24 Jul 2026: over 80 % of the Claude Code system prompt removed for Opus 5 and Fable 5 with no measurable loss on its coding evaluations
+1000000 4096 32 3 15 0.15 95 10 20  # Google, Gemini 4 Neon: 1M window, 4,096-token cacheable prefix, 32 % lower cost per task than Carbon at high, prices in dollars per million tokens, active tool set 10 to 20
+200  # Anthropic define-tools doc: about 100 tokens for a flat input example and about 200 for a nested one

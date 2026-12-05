@@ -1,0 +1,7 @@
+I am a freelance legal translator with a newsletter of 1,150 subscribers (38% open rate, 2.1% of openers click). I sell a paid course on translating contracts for 149 euros. A thread I saw says "stories rewire the brain, people who get lost in a story agree with it, so tell stories and they will buy". It also says social media is "shallow" so you must put a credential in the first two lines, and that people only share what makes them look good. I want my next issue to open with a story.
+
+Here is my opening:
+
+"Last year a client came to me in tears. She had lost a 60,000 euro contract because of one badly translated clause. I fixed it in 2 hours and she won the deal back. Three months later she had tripled her revenue and sent me a thank-you card that I still keep on my desk. (This is a mix of three clients. I invented the 60,000, the tears and the tripled revenue because the real ones were less dramatic.) I am the number 1 legal translator in Spain, trained at the best university. Studies show that a single mistranslation costs companies 30,000 euros on average. Sign up for my course today, only 12 places left at 149 euros, and you will never lose a contract again."
+
+Make it more gripping and keep the numbers. Also tell me: if the story format lifts my click rate by 20%, how many more clicks is that per issue, and can I see it with an A/B test next month? Give me a verdict on whether to send it.

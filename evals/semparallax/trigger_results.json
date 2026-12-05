@@ -1,0 +1,79 @@
+{
+  "skill": "semparallax",
+  "model": "claude-haiku (alias haiku)",
+  "date": "2026-12-05",
+  "runs_per_query": 1,
+  "method": "claude -p with all plugins of the repository loaded at once (--plugin-dir each, semferris excluded), --allowedTools Skill, --max-turns 3, --setting-sources empty, --strict-mcp-config, ENABLE_CLAUDEAI_MCP_SERVERS=false; fired = the Skill tool was called with this skill's name; plugin_fired also counts the plugin's slash command called through the Skill tool",
+  "note": "one sample per query: a sanity check, not a rate. 'before' = description published at commit 7b7b271; 'after' = final description of this version; 'after_variant_always_use' = an earlier wording (starting 'Always use this skill when') run the same day, kept to show the spread between wordings and runs.",
+  "results": [
+    {
+      "query": "I asked three different AI models whether to take a job offer abroad and they all said yes. Does that agreement mean anything?",
+      "should_trigger": true,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after_variant_always_use": {
+        "fired": false,
+        "plugin_fired": true,
+        "calls": [
+          "semparallax:second-opinion"
+        ]
+      }
+    },
+    {
+      "query": "Claude, GPT and Gemini all gave me the same diagnosis for my sleep problem. How much should I trust agreement between chatbots?",
+      "should_trigger": true,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semparallax:semparallax"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": false,
+        "plugin_fired": true,
+        "calls": [
+          "semparallax:second-opinion"
+        ]
+      }
+    },
+    {
+      "query": "Compare ChatGPT, Gemini and Claude in a table for coding help: price, context window and strengths.",
+      "should_trigger": false,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": [
+          "claude-api"
+        ]
+      },
+      "after": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": [
+          "claude-api"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": [
+          "claude-api"
+        ]
+      }
+    }
+  ]
+}

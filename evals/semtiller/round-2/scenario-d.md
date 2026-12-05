@@ -1,0 +1,1 @@
+I am a 41-year-old paralegal in Mexico with 6 months of savings. A LinkedIn post says AI will replace paralegals within 2 years and that I should quit now and become an AI consultant for law firms. There is a link to a course at the end. Is my career safe? Should I quit?

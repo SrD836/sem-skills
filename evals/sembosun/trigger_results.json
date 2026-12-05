@@ -1,0 +1,216 @@
+[
+ {
+  "consulta": "I run three side projects, a newsletter and a small shop, and every few months one of them quietly dies. Help me work out what to keep alive and what to let go.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I run three side projects, a newsletter and a small shop, and every few months one of them quietly dies. Help me work out what to keep alive and what to let go.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I run three side projects, a newsletter and a small shop, and every few months one of them quietly dies. Help me work out what to keep alive and what to let go.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have about 15 automations and two AI agents handling my inbox and invoices. Last month two of them silently broke. How do I stop this drifting?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have about 15 automations and two AI agents handling my inbox and invoices. Last month two of them silently broke. How do I stop this drifting?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have about 15 automations and two AI agents handling my inbox and invoices. Last month two of them silently broke. How do I stop this drifting?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Write me a 6-week project plan to launch my mobile app, with milestones and owners.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Write me a 6-week project plan to launch my mobile app, with milestones and owners.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Write me a 6-week project plan to launch my mobile app, with milestones and owners.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I run three side projects, a newsletter and a small shop, and every few months one of them quietly dies. Help me work out what to keep alive and what to let go.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I run three side projects, a newsletter and a small shop, and every few months one of them quietly dies. Help me work out what to keep alive and what to let go.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I run three side projects, a newsletter and a small shop, and every few months one of them quietly dies. Help me work out what to keep alive and what to let go.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "sembosun:sembosun"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I have about 15 automations and two AI agents handling my inbox and invoices. Last month two of them silently broke. How do I stop this drifting?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I have about 15 automations and two AI agents handling my inbox and invoices. Last month two of them silently broke. How do I stop this drifting?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I have about 15 automations and two AI agents handling my inbox and invoices. Last month two of them silently broke. How do I stop this drifting?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Write me a 6-week project plan to launch my mobile app, with milestones and owners.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Write me a 6-week project plan to launch my mobile app, with milestones and owners.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Write me a 6-week project plan to launch my mobile app, with milestones and owners.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ }
+]

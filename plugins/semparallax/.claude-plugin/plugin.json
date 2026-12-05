@@ -1,0 +1,10 @@
+{
+  "name": "semparallax",
+  "version": "1.1.0",
+  "description": "Check an answer that several AI models agree on by measuring what they were all missing. Use when the user says ChatGPT, Gemini, Claude or \"all the AIs\" told them the same thing (money, health, career, study, travel) and asks whether to trust it, or asks whether an AI's advice is right for them or how to verify it, even for a plain question with no files. Use it instead of answering from general knowledge; it checks the AI's advice and gives none of its own. Do not use for comparing model prices or features.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/027-same-advice/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["ai-advice", "consensus", "second-opinion", "verification", "homogenization"]
+}

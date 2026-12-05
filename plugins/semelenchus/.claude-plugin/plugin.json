@@ -1,0 +1,18 @@
+{
+  "name": "semelenchus",
+  "version": "1.0.1",
+  "description": "Plan and run learning a skill by being corrected instead of by watching, with a tutor, an examiner and a reviewer. Use when the user says \"I keep watching tutorials and still cannot do it\", \"I study a lot but freeze when I have to perform\", \"make me a study plan\", \"quiz me\", \"I have an exam or interview in N weeks\", \"how do I learn X fast\", or pastes a viral learning thread, even when they only describe hours of lessons or notes and ask what to do next. Do not use for learning disorders, ADHD, anxiety or burnout, medical or safety-critical training, or promising how fast anyone will learn.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/011-learn-fast-get-corrected/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "retrieval-practice",
+    "spaced-repetition",
+    "feedback",
+    "deliberate-practice"
+  ]
+}

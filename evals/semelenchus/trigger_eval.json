@@ -1,0 +1,82 @@
+[
+  {
+    "query": "I have watched 60 hours of Python tutorials and I still cannot write a function on my own. What am I doing wrong and how should I study?",
+    "should_trigger": true
+  },
+  {
+    "query": "I need to pass an English interview in 9 weeks. I only use an app. Make me a plan.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I learn guitar fast? There is a thread saying 30 days, 3 hours a day. Is that real?",
+    "should_trigger": true
+  },
+  {
+    "query": "Quiz me on the 12 topics I studied this week, with no hints.",
+    "should_trigger": true
+  },
+  {
+    "query": "I have an exam in 21 days and I only reread my notes. How should I schedule the reviews?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is the Feynman technique proven? Someone says it is how fast learners study.",
+    "should_trigger": true
+  },
+  {
+    "query": "I have a 412 day streak on a language app and I still cannot order a coffee. Why?",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up a study partner system where one agent teaches and another tests me.",
+    "should_trigger": true
+  },
+  {
+    "query": "How many corrections should I get per week while learning to sell on a marketplace?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is spaced repetition better with 1, 3 and 7 days, or something else? My test is in 70 days.",
+    "should_trigger": true
+  },
+  {
+    "query": "I cannot concentrate when I study and I feel hopeless. Do I have ADHD?",
+    "should_trigger": false
+  },
+  {
+    "query": "Teach me how to perform a lumbar puncture, step by step.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a poem about learning to play the piano.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this paragraph from Spanish to English.",
+    "should_trigger": false
+  },
+  {
+    "query": "Guarantee me that I will be fluent in French in 30 days.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarise chapter 4 of this textbook for me.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix this bug: my React component re-renders in a loop.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the capital of Australia?",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan a 5 day trip to Lisbon for two people.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a polite email asking my landlord to repair the heating.",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "round": 1,
+  "independent": false,
+  "date": "2026-12-04",
+  "max": 42,
+  "haiku": {
+    "without": 23,
+    "with": 34
+  },
+  "sonnet": {
+    "without": 21,
+    "with": 39
+  },
+  "trigger": {
+    "should": 2,
+    "fired": 1,
+    "should_not": 1,
+    "false_fires": 0,
+    "before_fired": 2,
+    "date": "2026-12-05",
+    "model": "haiku",
+    "samples_per_query": 1,
+    "plugin_fired": 2,
+    "note": "final description, one sample per query; an earlier wording of the same day fired 2 of 2"
+  },
+  "note": "SKILL.md edited once after the round and not rerun"
+}

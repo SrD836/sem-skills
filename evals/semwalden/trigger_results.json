@@ -1,0 +1,81 @@
+{
+  "skill": "semwalden",
+  "date": "2026-12-05",
+  "model": "claude-haiku (alias haiku)",
+  "method": "claude -p with all plugins in plugins/ loaded at once via --plugin-dir, --setting-sources '', --strict-mcp-config, --allowedTools Skill, --max-turns 3, ENABLE_CLAUDEAI_MCP_SERVERS=false; one run per query; fired = the skill's plugin was called through the Skill tool (a command of the same plugin counts). The other skills' descriptions were also being rewritten during the same session, so the set of competitors was not constant.",
+  "queries_written_for_this_test": true,
+  "before": {
+    "should": 2,
+    "fired": 2,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "after": {
+    "should": 2,
+    "fired": 2,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "results": [
+    {
+      "query": "I saw a 5am club thread that says waking at 5 transforms your life. I want to build a side project but only have evenings. Is it worth copying?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [
+          "semwalden:semwalden"
+        ],
+        "fired": true
+      },
+      "first_rewrite": {
+        "skills_called": [
+          "semwalden:semwalden"
+        ],
+        "fired": true
+      },
+      "final_rewrite": {
+        "skills_called": [
+          "semwalden:semwalden"
+        ],
+        "fired": true
+      }
+    },
+    {
+      "query": "How do I actually protect one focused hour a day for my own project when my day job eats everything?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [
+          "semwalden:semwalden"
+        ],
+        "fired": true
+      },
+      "first_rewrite": {
+        "skills_called": [
+          "semwalden:semwalden"
+        ],
+        "fired": true
+      },
+      "final_rewrite": {
+        "skills_called": [
+          "semwalden:semwalden"
+        ],
+        "fired": true
+      }
+    },
+    {
+      "query": "I feel burned out and cannot focus at all lately. What should I do?",
+      "should_fire": false,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    }
+  ]
+}

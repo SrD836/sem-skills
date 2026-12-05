@@ -1,0 +1,37 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"   # weekly, so a link that dies between pushes still shows up
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate skills, manifests and relative links
+        run: python scripts/validate.py
+      - name: Validate the new-skill template
+        run: python scripts/validate.py --root template
+      - name: Check the marketplace file and the README table are current
+        run: |
+          python scripts/sync_marketplace.py --check
+          python scripts/build_readme_table.py --check
+      - name: Test the scripts
+        run: python -m unittest discover -s scripts -p "test_*.py"
+
+  links:
+    # Separate job: a site that is down for an hour should not hide the result of the checks above.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check absolute links (403, 405 and 429 are tolerated)
+        run: python scripts/check_links.py

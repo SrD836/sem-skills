@@ -1,0 +1,63 @@
+{
+  "skill": "semvarro",
+  "date": "2026-12-05",
+  "model": "claude-haiku (alias haiku)",
+  "method": "claude -p with all plugins in plugins/ loaded at once via --plugin-dir, --setting-sources '', --strict-mcp-config, --allowedTools Skill, --max-turns 3, ENABLE_CLAUDEAI_MCP_SERVERS=false; one run per query; fired = the skill's plugin was called through the Skill tool (a command of the same plugin counts). The other skills' descriptions were also being rewritten during the same session, so the set of competitors was not constant.",
+  "queries_written_for_this_test": true,
+  "before": {
+    "should": 2,
+    "fired": 1,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "after": {
+    "should": 2,
+    "fired": 2,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "results": [
+    {
+      "query": "We run six agents for customer onboarding and they keep repeating the same mistake because they do not know our internal policies. How do we get the company knowledge to them and keep it current?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [
+          "semvarro:semvarro"
+        ],
+        "fired": true
+      }
+    },
+    {
+      "query": "Audit our agent skills folder and wiki. We want a curator process so that fixes get reviewed before they go in.",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [
+          "semvarro:factory"
+        ],
+        "fired": true
+      },
+      "first_rewrite": {
+        "skills_called": [
+          "semvarro:semvarro"
+        ],
+        "fired": true
+      }
+    },
+    {
+      "query": "How do I add long-term memory notes to my personal chatbot so it remembers my preferences?",
+      "should_fire": false,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    }
+  ]
+}

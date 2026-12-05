@@ -1,0 +1,10 @@
+{
+  "name": "semjanus",
+  "version": "1.1.0",
+  "description": "Think through a change of direction or a stuck habit without hype: what you did versus what you say, then one goal and a review plan. Use when the user says \"I want to change my life or my career this year\", \"my goals never stick\", \"everyone says I am just scared\", \"I keep putting this off and I don't know why\", \"help me plan my year\", or pastes journal answers, a goals list or a calendar. Use it instead of answering from general knowledge. Do not use for mental-health crises, medical, legal or money decisions, company strategy or habit-app code.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/004-dan-koe/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["mindset", "habits", "planning", "reflection", "goals"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "semtiller",
+  "version": "1.1.0",
+  "description": "Review a career or income decision driven by fear of AI taking your job: check the numbers, ask how many people fail, see who sells what, and design a cheap time-boxed test with a stop rule. Use when the user says \"AI will take my job, should I quit and start a business?\", \"should I build a personal brand?\", \"is my career safe from AI?\", or pastes a viral thread, course pitch or plan. Do not use for writing code, productivity tips, picking investments, or tax and legal advice.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/006-hussain-ibarra/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["career", "decision-making", "ai-jobs", "personal-brand", "base-rates"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "semqcrypt",
+  "version": "1.2.0",
+  "description": "Audit code, server config or a small organisation for quantum-vulnerable cryptography (RSA, elliptic curves, Diffie-Hellman) and produce a prioritised post-quantum migration plan. Use whenever the user asks \"are we quantum-safe?\", \"do I need to worry about quantum computers?\", \"what must I change in TLS or SSH for post-quantum?\", \"harvest now, decrypt later\" or \"replace RSA with ML-KEM\", with or without files, or pastes a TLS, SSH or JWT config. Do not use for general security reviews, password hashing or classical crypto bugs.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/003-post-quantum-encryption/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "post-quantum",
+    "cryptography",
+    "security",
+    "ml-kem",
+    "migration"
+  ]
+}

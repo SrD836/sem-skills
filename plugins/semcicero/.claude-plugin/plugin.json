@@ -1,0 +1,18 @@
+{
+  "name": "semcicero",
+  "version": "1.1.0",
+  "description": "Review or build a plan to win an audience with cognitive biases (negativity, framing, visible effort, a real mistake, in-group jokes) and keep it honest. Use when the user asks how to turn followers into fans with psychology, whether a tactic is manipulative (loss-framed titles, countdowns, limited spots, a loading bar, a confession post), or pastes a thread promising cult-like fans from biases, even for a quick question about one tactic. Do not use for political persuasion, health or financial products, children, fake reviews or scarcity, or legal advice.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/008-tuan-le-cognitive-biases/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "audience",
+    "persuasion",
+    "cognitive-biases",
+    "ethics",
+    "content-strategy"
+  ]
+}

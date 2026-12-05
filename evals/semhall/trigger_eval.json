@@ -1,0 +1,22 @@
+[
+  {"query": "How exposed is my SaaS company to AI agents and what should I measure first?", "should_trigger": true},
+  {"query": "We charge 40 dollars per seat. If AI agents do half the work, what happens to our revenue?", "should_trigger": true},
+  {"query": "A thread says software is dead and margins will fall to e-commerce levels. Does the evidence hold up?", "should_trigger": true},
+  {"query": "I am about to buy a small subscription software business. How do I stress-test the moat against AI?", "should_trigger": true},
+  {"query": "Our agents produce a quarterly memo about how disrupted each of our portfolio companies is. How should we structure the pipeline?", "should_trigger": true},
+  {"query": "Is this essay about aluminium and software right that coding becomes a commodity?", "should_trigger": true},
+  {"query": "Will agents kill per-seat pricing for our helpdesk product? Give me numbers, not opinions.", "should_trigger": true},
+  {"query": "What is my moat now that a competitor can rebuild our app with Claude Code in a few weeks?", "should_trigger": true},
+  {"query": "Customers could migrate off our tool in a day using an AI agent. How much is our lock-in worth in dollars per month?", "should_trigger": true},
+  {"query": "Audit my subscription product: which parts depend on things AI is making cheap?", "should_trigger": true},
+  {"query": "What is the best stock to buy to profit from the AI software selloff?", "should_trigger": false},
+  {"query": "Write a Python function that parses a CSV of customers.", "should_trigger": false},
+  {"query": "Help me write a tagline for my accounting software.", "should_trigger": false},
+  {"query": "What will fall apart in my side projects if I stop maintaining them for three months?", "should_trigger": false},
+  {"query": "Fix the failing unit test in my React login form.", "should_trigger": false},
+  {"query": "Summarise this article about the history of aluminium for a school project.", "should_trigger": false},
+  {"query": "Which cloud provider is cheapest for hosting a small Django app?", "should_trigger": false},
+  {"query": "Draft a cold email to sell my SaaS to dental clinics.", "should_trigger": false},
+  {"query": "How do I pay myself a salary from my company in Spain?", "should_trigger": false},
+  {"query": "Explain how transformers work to a ten-year-old.", "should_trigger": false}
+]

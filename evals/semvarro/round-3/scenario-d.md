@@ -1,0 +1,1 @@
+We run 4 AI agents that handle refund requests for an online shop. They keep applying a 30-day return rule, but we changed it to 14 days in October. The policy lives in 3 places: a Notion page, the agents' prompt and the public FAQ. Sometimes an agent writes "I am not sure about the policy". How do we make the agents' knowledge fix itself over time?

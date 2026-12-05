@@ -1,0 +1,9 @@
+task,cost_wrong,verify,future_contact,learning,sandboxed,hours
+Rename CSS classes on the marketing page,1,1,1,n,y,2
+Add CSV export to the admin report,2,2,3,n,n,4
+Payment retry logic for failed charges,5,4,5,n,n,6
+Refactor session handling in the login flow,4,3,5,n,n,10
+Learn the job-queue library before adopting it,3,3,4,y,n,5
+Weekly report email template,2,1,2,n,n,3
+Add database indexes on the production orders table,4,2,3,n,n,3
+Bump patch versions of dependencies,3,1,2,n,n,2

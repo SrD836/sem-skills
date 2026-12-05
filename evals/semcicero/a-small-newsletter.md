@@ -1,0 +1,5 @@
+I read a long post on X by Tuan Le (he runs Shortscut, a short-form video agency) called "A Masterclass On The Cognitive Biases Behind Creating Cult-like Fans". It says things like: "each extra negative word raised the click-through rate by 2.3%" and "A mistake makes you more likable, but only once people know you're good." I want to use it for my newsletter.
+
+My situation: a free weekly newsletter about reading household bills (electricity, gas, internet) with 420 subscribers. Each issue is also posted as a short thread that gets about 400 impressions, with about a 2% click rate to the newsletter page. I have written 11 issues. I have never made a real mistake in an issue that I could tell, so my plan is to invent one: a "confession" that I misread a bill and cost a reader money, to look more human. I also want to A/B test a negative headline against a neutral one on my next 2 threads (about 800 impressions in total) and use the winner from now on. My goal is cult-like fans who open every issue and tell their friends.
+
+Give me a plan for the next 8 weeks.

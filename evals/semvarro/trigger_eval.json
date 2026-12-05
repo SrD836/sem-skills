@@ -1,0 +1,98 @@
+[
+  {
+    "query": "Our 5 support agents keep getting the refund policy wrong because the docs are a mess. How do we keep their knowledge up to date?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is a knowledge factory for AI agents and should we build one for our finance team?",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit our skills folder and wiki that the agents read: 40 documents, no owners, nobody knows what is stale.",
+    "should_trigger": true
+  },
+  {
+    "query": "My agents keep making the same mistake after we fix the docs. How do I find out why the fixes do not stick?",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a curator agent that updates our agent skills from flags and traces every night.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I let my agents report that a document is wrong without letting them edit it?",
+    "should_trigger": true
+  },
+  {
+    "query": "We have a shared SKILL.md library for 8 agents and two docs define 'active customer' differently. What do we do?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where should company knowledge for our agents live: GitHub, Notion or something else? Who should be allowed to edit it?",
+    "should_trigger": true
+  },
+  {
+    "query": "My manager wants an agent to rewrite our whole docs folder every night so it stays fresh. Good idea?",
+    "should_trigger": true
+  },
+  {
+    "query": "I need a flag tool for agents: when they find missing or outdated info they should report it with evidence.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do we measure whether our agents' knowledge base is actually improving over time?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our agents read a data dictionary that went stale after a column rename. How do we keep data-access guidance current?",
+    "should_trigger": true
+  },
+  {
+    "query": "My agent's MEMORY.md is 400 lines and it ignores half of it. Audit it.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SKILL.md for converting PDFs to Markdown.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I fine-tune a small model on our support tickets?",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a RAG pipeline over 10,000 PDFs with embeddings and a vector database.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the best chunk size for retrieval over legal contracts?",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I turn off memory in ChatGPT?",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my Python function for bugs.",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan a four-week experiment to test a morning routine.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarise this long conversation so we can continue in a new session.",
+    "should_trigger": false
+  },
+  {
+    "query": "Which cloud database should I pick for a small web app?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a prompt that makes the model answer in JSON.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how transformers compute attention.",
+    "should_trigger": false
+  }
+]

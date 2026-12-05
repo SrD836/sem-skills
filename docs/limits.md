@@ -1,0 +1,26 @@
+# Limits
+
+The general limits are in the [README](../README.md#limits). The list below is the per-skill record of the rounds published up to version 1.6.0. Where it says a skill's trigger queries "have not been run", that is out of date: version 1.7.0 ran a short trigger test for every skill (`evals/<skill>/trigger_results.json`, with the method and its limits in [how we test](how-we-test.md)). Newer rounds are described in each skill's `evals/<skill>/README.md`.
+
+- Each skill judges what is in the files you give it. Checks or crypto that live in other systems show up as questions, not findings.
+- Dates, library versions and thresholds change. The reference files carry their dates, so verify them at the source before you rely on them.
+- The test numbers come from one run per case, three cases per skill, graded by models.
+- Some late edits to semdynamo were not re-tested; they are listed in [its results](../evals/semdynamo/README.md).
+- semjanus was changed after its first round of tests (a private writing step, softer wording on approach goals, the fresh-start effect); only the with-skill runs were repeated, and the fidelity review was not.
+- semwalden's round 2 was graded after fixes written from the failures of round 1 in the same cases, and its 20 trigger queries have not been run.
+- semscribe's published round was run after its command was renamed, with a `SKILL.md` edited once after earlier rounds on the same cases, so it is not independent evidence; its earlier rounds were invalid. Haiku gained about 2 checks per answer, below the 3 we use as a clear win.
+- semcicero's round 2 (33 and 40) followed one fix written after round 1 on the same cases, and its trigger test is not independent.
+- sembosun's fourth round is the only valid one: the first three were hidden by a command with the skill's name, and the skill was edited twice in between, so its result is not independent evidence. The grader marked an invented figure in two answers.
+- semlethe's valid round followed one edit made after reading earlier, invalid rounds, and the tests did not run its scripts. The invalid rounds are in `evals/semlethe/superseded/`.
+- semcadence's final round followed edits made after earlier rounds on the same cases, so it is not independent evidence; one grader note is doubtful, and its 20 trigger queries are written but have not been run. The rounds hidden by a command with the skill's name are in `evals/semcadence/superseded/`.
+- semelenchus's round 2 followed edits written from the failures of round 1 on the same cases; its checks ask for the parts of the method, so the baselines score very low, and its tutor agent was not run on its own. The first run, hidden by a command with the skill's name, is in `evals/semelenchus/superseded/`.
+- semhall's single round used cases written by the skill's author, and the grader marked as invented some figures that are in the skill's evidence file. Nothing was changed after the run.
+- semgriot's 14 checks were written from what the skill promises, so they measure that the method is followed, not that a video gets more views. Its first two rounds, hidden by a command with the skill's name, are in `evals/semgriot/superseded/`.
+- semvarro's round 2 followed one edit to `SKILL.md` made after round 1 on the same cases, so it is not independent evidence; Haiku was under the bar of 3 checks per answer in round 1. Its subagents were tried once by hand and its 20 trigger queries are written but have not been run.
+- semoccam's round 2 followed one edit made after round 1 on the same cases and a reworded check, so it is not independent evidence; round 1 is kept. Its 20 trigger queries have not been run. Nothing here tests the five habits of the post on the model it names.
+- semtessera has a single round, with cases and checks written after the skill, so part of the gap measures following its format; its trigger queries have not been run.
+- semagora's round 2 followed an edit written from the grader notes of round 1 on the same cases, so it is not independent evidence, and the baselines were already strong on arithmetic. The tests did not run its scripts, and its trigger queries have not been run.
+- semmetis's published round 3 followed one edit to `SKILL.md` made after round 1 and two scenarios reworded after round 2, all on the same cases, so it is not independent evidence; rounds 1 and 2 are kept in `evals/semmetis/superseded/`. The tests did not run its scripts, so the models did the arithmetic by hand. Its trigger queries have not been run.
+- semtabula's round 2 followed one edit to `SKILL.md` after Haiku gained only 2.4 checks per answer in round 1, so it is not independent evidence; round 1 is kept. The tests did not run its scripts or its agents.
+- sempolaris has a single round; one sentence of `SKILL.md` was edited after it and the round was not repeated. The tests did not run its scripts or agents; they were tried by hand, 23 tests pass, and the trigger queries have not been run.
+- semparallax has a single round with checks written after the skill, so there is a ceiling, and the grader is a Sonnet model. Its description was widened after a first trigger test (5 of 12 should-trigger queries, then 9 of 12; none of the 12 that should not trigger did), which is not independent. The tests did not run its scripts.

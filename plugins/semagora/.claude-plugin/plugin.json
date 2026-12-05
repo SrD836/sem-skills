@@ -1,0 +1,18 @@
+{
+  "name": "semagora",
+  "version": "1.0.1",
+  "description": "Decide whether to sell a robot or AI agent, charge per completed job, or run the service yourself, by cost per completed job and who carries the volume risk. Use when the user asks \"should we sell the robot or sell the service?\", \"RaaS or price per job?\", \"is this vendor's price per result fair?\", \"should we open more sites?\", or pastes unit economics of a robot, drone or AI-agent business, even if they only describe the business and ask what to charge. Do not use for seat-based software pricing with no operations behind it, company valuation, or investment advice.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/022-sell-the-robot-or-the-job/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "robotics",
+    "pricing",
+    "unit-economics",
+    "outcome-pricing",
+    "agents"
+  ]
+}

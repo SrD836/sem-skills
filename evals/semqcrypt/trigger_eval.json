@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Audit this project for post-quantum readiness.",
+    "should_trigger": true
+  },
+  {
+    "query": "Are we quantum-safe? Here is our nginx.conf.",
+    "should_trigger": true
+  },
+  {
+    "query": "What does \"harvest now, decrypt later\" mean for the backups we keep for seven years?",
+    "should_trigger": true
+  },
+  {
+    "query": "We sign our JWTs with RS256. Do we need to replace that before quantum computers arrive?",
+    "should_trigger": true
+  },
+  {
+    "query": "Find every place this repo uses RSA or ECDSA and tell me what to migrate first.",
+    "should_trigger": true
+  },
+  {
+    "query": "The NSA just told everyone to move to post-quantum cryptography. What should a 10-person agency actually do?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I switch our TLS key exchange to X25519MLKEM768 without breaking old clients?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is our SSH setup ready for ML-KEM? We still use ssh-rsa keys in authorized_keys.",
+    "should_trigger": true
+  },
+  {
+    "query": "Make me a cryptography bill of materials for this service and rank what to fix.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our wallet reuses addresses. How exposed is that to a future quantum computer?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this pull request for SQL injection and XSS.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I hash passwords with Argon2 in Python?",
+    "should_trigger": false
+  },
+  {
+    "query": "My TLS certificate expired. How do I renew it with certbot?",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how Shor's algorithm factors integers, for a physics class.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a function that encrypts a file with AES-256-GCM in Node.",
+    "should_trigger": false
+  },
+  {
+    "query": "Why does ssh say 'Permission denied (publickey)'?",
+    "should_trigger": false
+  },
+  {
+    "query": "Rotate the API keys in our CI secrets store.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how quantum computers work to a 12-year-old.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up a WireGuard VPN between two servers.",
+    "should_trigger": false
+  },
+  {
+    "query": "Add rate limiting to this Express login endpoint.",
+    "should_trigger": false
+  }
+]

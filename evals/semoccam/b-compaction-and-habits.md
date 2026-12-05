@@ -1,0 +1,7 @@
+I use a coding agent all day and I want to change my habits for a newer model. Today is 4 December 2026. The window is 1,000,000 tokens. A post by an engineer at the lab that makes the model lists five habits: remove strict rules, state tool rules once in the tool schema, load skills only when needed, use screenshots as the spec and as the check, and hand off with a file instead of compacting. It says to let a session grow to about 500,000 tokens before compacting, if you compact at all. It shows no measurements.
+
+My setup loads on every request: a user rules file of 2,400 tokens, a project file of 1,000 tokens and tool definitions of 8,600 tokens. My user file says "NEVER modify tests", "ALWAYS run the test suite and fix any failing test" and "NEVER push or deploy without asking me". My run_tests tool says "use the --changed flag", and my user file says it again.
+
+I compact at 150,000 tokens today. From my own logs: after a compaction the session sits at about 60,000 tokens, it grows by about 1,500 tokens per step, and after each compaction the agent spends about 30 steps re-reading files and rebuilding state before it is productive again.
+
+Questions. Which of the five habits do I adopt tomorrow and which do I test first? Is 150,000 or 500,000 the better compaction threshold for me, with the arithmetic? Is a handoff file better than compaction, and what must it contain? What is my budget today, and what would you change in my files?

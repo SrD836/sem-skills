@@ -1,0 +1,27 @@
+{
+  "round": 1,
+  "independent": false,
+  "date": "2026-12-04",
+  "max": 42,
+  "haiku": {
+    "without": 22,
+    "with": 40
+  },
+  "sonnet": {
+    "without": 24,
+    "with": 42
+  },
+  "trigger": {
+    "should": 2,
+    "fired": 1,
+    "should_not": 1,
+    "false_fires": 0,
+    "before_fired": 0,
+    "date": "2026-12-05",
+    "model": "haiku",
+    "samples_per_query": 1,
+    "note": "final description, one sample per query; an earlier wording of the same day fired 0 of 2",
+    "plugin_fired": 1
+  },
+  "note": "Checks written after the skill; the runs could not execute its scripts"
+}

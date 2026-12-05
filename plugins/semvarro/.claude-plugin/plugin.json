@@ -1,0 +1,10 @@
+{
+  "name": "semvarro",
+  "version": "1.0.1",
+  "description": "Design, audit and run the knowledge loop of a team of AI agents doing a recurring company job: sort what they know, give them a flag tool for gaps, and have a curator agent fix them in small reviewed changes. Use when the user says \"my agents do not know how our company works\", \"how do I keep agent skills and docs up to date?\", \"build a knowledge factory\", \"the agents keep repeating a mistake\", \"audit our skills folder or wiki\". Do not use for the private memory of a single agent (use semlethe), fine-tuning, plain retrieval or chat-app memory settings.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/015-knowledge-factory/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["knowledge-factory", "agent-skills", "curator-agent", "context-engineering", "claude-code", "subagents"]
+}

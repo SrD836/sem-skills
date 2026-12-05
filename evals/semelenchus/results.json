@@ -1,0 +1,30 @@
+{
+  "round": 3,
+  "independent": true,
+  "date": "2026-12-05",
+  "max": 14,
+  "cases": 1,
+  "haiku": {
+    "without": 2,
+    "with": 11
+  },
+  "sonnet": {
+    "without": 2,
+    "with": 13
+  },
+  "trigger": {
+    "should": 6,
+    "fired": 2,
+    "should_not": 3,
+    "false_fires": 0,
+    "before": {
+      "should": 6,
+      "fired": 4,
+      "should_not": 3,
+      "false_fires": 0
+    },
+    "queries": 3,
+    "repetitions": 3,
+    "model": "haiku"
+  }
+}

@@ -1,0 +1,41 @@
+# Evidence used by sembosun
+
+Every number the skill may state, with its source, how it was read and how far it goes. Anything not in this list is either the user's own number or must be labelled "my estimate". Read on 4 December 2026.
+
+How each source was read: "abstract" means the abstract on PubMed or the publisher page was opened and read; "page" means the full web page was opened; "search" means only a search summary was seen and the source was not opened (the skill does not rely on those for numbers).
+
+| # | Claim | Figure | Source and how it was read | What it does not show |
+|---|---|---|---|---|
+| 1 | Muscle mass falls with age | Median 0.47 % per year in men and 0.37 % per year in women across studies that compare 18-45 year-olds with people over 65; in people aged 75, 0.64 to 0.70 % per year (women) and 0.80 to 0.98 % per year (men); strength falls 2 to 5 times faster than mass | Mitchell et al. (2012), *Frontiers in Physiology* 3:260, doi:10.3389/fphys.2012.00260, abstract | Mostly cross-sectional. It does not give a rate that starts at exactly 30, and it is not a test of lifting weights |
+| 2 | A small dose can maintain strength and muscle size | After 16 weeks of training 3 days a week, 70 adults kept most of the gain for 32 weeks on one-third or one-ninth of the dose. The young kept muscle size at both doses; adults aged 60 to 75 did not keep size, though their strength gains were largely kept | Bickel, Cross and Bamman (2011), *Medicine & Science in Sports & Exercise* 43(7):1177-1187, doi:10.1249/MSS.0b013e318207c15d, abstract | One trial, 32 weeks, resistance training only. It says nothing about friendships, writing or business |
+| 3 | The minimal dose, summarised | Strength and size in younger people for up to 32 weeks with as little as 1 session a week and 1 set per exercise at the same relative load; older people may need up to 2 sessions a week and 2 to 3 sets | Spiering et al. (2021), *Journal of Strength and Conditioning Research* 35(5):1449-1458, abstract (a narrative review) | A review of a few trials, not a prescription |
+| 4 | Checklists in surgery | In 8 hospitals, deaths fell from 1.5 % to 0.8 % (P = 0.003) and inpatient complications from 11.0 % to 7.0 % (P < 0.001), 3733 patients before and 3955 after | Haynes et al. (2009), *New England Journal of Medicine* 360(5):491-499, doi:10.1056/NEJMsa0810119, abstract | A before-and-after design with no control group; it supports checklists in surgery, not "systems" in general |
+| 5 | Spaced practice beats massed practice for recall | 839 assessments in 317 experiments in 184 articles; the best gap between study sessions grows with how long you need to remember | Cepeda et al. (2006), *Psychological Bulletin* 132(3):354-380, doi:10.1037/0033-2909.132.3.354, abstract | Verbal recall tasks in the lab. It does not compare "20 minutes a day" with "3 hours a month" for a musician |
+| 6 | School languages | Spanish learned in school, 733 people: memory fell steeply for the first 3 to 6 years, then stayed flat for up to 30 years before a final decline; what survived depended on the level of original training | Bahrick (1984), *Journal of Experimental Psychology: General* 113(1):1-29, abstract | One language, one country; recall tests, not conversation |
+| 7 | Friendships need contact | In 25 students followed for 18 months, the emotional intensity of friendships was more sensitive than that of family ties to falling contact and fewer shared activities | Roberts and Dunbar (2011), *Evolution and Human Behavior* 32(3):186-197, abstract on the Oxford University Research Archive | Small sample. No dose ("once a month") was tested |
+| 8 | Beliefs persist | In two experiments with 130 people, beliefs built on invented case studies survived a full debriefing | Anderson, Lepper and Ross (1980), *Journal of Personality and Social Psychology* 39(6):1037-1049, search only | Lab study on one topic; it does not measure how fast beliefs harden over decades |
+| 9 | Pre-mortem | Imagining that an event has already happened raised the number of reasons people produced by about 30 % in the 1989 study; the 2007 Klein article words it as "correctly identify reasons" | Mitchell, Russo and Pennington (1989), *Journal of Behavioral Decision Making* 2:25-38, via a reading by Jason Collins (corporate.jcx.au/premortem, page); Klein (2007), *Harvard Business Review*, Sept., page (intro only) | The 30 % is a count of reasons, not accuracy. Use it as "more reasons", not "better forecasts" |
+| 10 | Preventive upkeep is cheaper than rebuilding (roads) | "Spending $1 on pavement preservation ... eliminates or delays spending $6 to $10 on future rehabilitation or reconstruction"; an example of 4 slurry-seal treatments over 25 years at about $68,000 per lane-mile against $330,000 for reconstruction | FHWA, *Pavement Preservation Compendium II*, ppc06.pdf, text read from the PDF | Pavement only. Nothing found for bridges. Treat as a direction, not a multiplier for your project |
+| 11 | Waiting time grows faster than load | For one server with random arrivals and equal-sized jobs on average (M/M/1), mean wait in the queue is rho / (1 - rho) times the job length: 1 at 50 %, 4 at 80 %, 9 at 90 %, 19 at 95 % (the sums are exact; see `slack_calc.py`). Rule of thumb in the source: do not aim above 80 to 85 % | Standard queueing result; rule of thumb from the third-bit.com article of 1 June 2026, page | A model of random queues. A calendar is not random, and the number is an illustration, not a forecast |
+| 12 | Entropy is not "disorder" in everyday life | The second law applies to isolated systems; a living thing keeps its order by taking in energy and exporting entropy (Schrödinger's "feeding on negative entropy") | Schrödinger (1944), *What Is Life?* (a full text is online; the passage was seen through a search summary only, and the book was not opened), with Wikipedia's "Entropy and life" for the open-system reading, search only | A physics-flavoured metaphor in the post. Nothing in it is measured |
+| 13 | Slack | Efficiency pushed to the limit removes the room to change | DeMarco (2001), *Slack*, Broadway Books, ISBN 9780767907682, catalogue records, search only | A book of arguments, not a trial |
+| 14 | Inflation in Spain | Annual CPI 4.9 % in October 2026 (INE press release of 13 November 2026); flash estimate 4.1 % for November | INE, "Índice de Precios de Consumo. Octubre 2026", page; the flash estimate from the INE announcement, search only | Today's figure. It changes monthly. Read the current one before using it |
+| 15 | Frequency of posting and reach | No source found that says posting more often raises reach. The open-source recommender has an author-diversity scorer that lowers the score of repeated posts from one author inside a single feed request | Third-party write-ups of the released code, search only | Not primary. Do not state a rule either way |
+
+## Claims in the original essay that no source supports (do not repeat them as facts)
+
+- "Two days for your masterpiece to be forgotten, a month for your fans, six months for your industry."
+- "Writing to a friend once a month maintains most friendships."
+- "Looking at your finances for an hour a month finds most problems early."
+- "Musicians who practice twenty minutes a day retain much more than those who practice three hours once a month." The direction agrees with spaced-practice research (row 5); the comparison is not measured.
+- "Governments let bridges deteriorate and then pay ten times more." Roads have a documented $6 to $10 per dollar (row 10); bridges: nothing found.
+- "This idea comes from The Checklist Manifesto" (the "choose what will rot" passage). Not found in the book.
+- "Algorithms are designed to promote consistency." See row 15.
+- "The best founders keep two lists: maintain and let rot." Anecdote.
+
+## How the skill treats numbers
+
+1. A figure from this table goes with its source name and year and its limit.
+2. A figure from the user is repeated back as theirs and used in arithmetic that is shown.
+3. A figure from anywhere else is an estimate and is labelled "my estimate" or left out.
+4. Doses (minutes, sessions, cadences) are hypotheses for a test with a review date, never a prescription.

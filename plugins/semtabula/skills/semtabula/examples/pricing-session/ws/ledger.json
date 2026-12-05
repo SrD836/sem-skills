@@ -1,0 +1,186 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "line": 3,
+      "text": "ok so the question is whether we move everyone to annual plans.",
+      "type": "general",
+      "flags": [
+        "absolute",
+        "unsupported"
+      ],
+      "test": "",
+      "result": "This is the question, not a claim.",
+      "status": "dropped",
+      "source": ""
+    },
+    {
+      "id": "C2",
+      "line": 3,
+      "text": "we have 412 customers paying 29 dollars a month and monthly churn is 4.1% which is basically a leak.",
+      "type": "quant",
+      "flags": [
+        "handwave",
+        "unsupported"
+      ],
+      "test": "calc",
+      "result": "412 x 4.1% = 16.9 customers lost a month, about 490 dollars of monthly revenue (16.9 x 29). The 4.1% comes from the founder's dashboard and was not re-derived.",
+      "status": "holds",
+      "source": "own billing dashboard"
+    },
+    {
+      "id": "C3",
+      "line": 3,
+      "text": "roughly half of customers leave within a year so annual plans are always better, you lock them in.",
+      "type": "comparative",
+      "flags": [
+        "absolute",
+        "unsupported"
+      ],
+      "test": "calc+counterexample",
+      "result": "0.959^12 = 0.605, so 39.5% leave within a year, not half. Half would need 5.6% monthly churn. Counterexample to \"always better\": at 1% monthly churn only 11.4% leave in a year and the lock-in matters much less. New wording: about 4 in 10 leave within a year at 4.1% monthly churn.",
+      "status": "changed",
+      "source": ""
+    },
+    {
+      "id": "C4",
+      "line": 3,
+      "text": "Acme has paid for 14 months so they clearly like us but that is one case.",
+      "type": "quant",
+      "flags": [
+        "handwave",
+        "unsupported"
+      ],
+      "test": "example",
+      "result": "One customer staying 14 months says nothing about whether customers like us; dropped.",
+      "status": "dropped",
+      "source": ""
+    },
+    {
+      "id": "C5",
+      "line": 5,
+      "text": "somehow the discount pays for itself because the cash comes in up front and we can use it.",
+      "type": "causal",
+      "flags": [
+        "handwave",
+        "unsupported"
+      ],
+      "test": "calc",
+      "result": "Annual price is 29 x 12 x 0.8 = 278.40. A monthly customer at 4.1% churn pays on average 29 x (1 - 0.959^12)/0.041 = 279.32 in the first year (9.63 paid months). So the discount costs about what churn already costs; the gain is cash timing, not extra revenue. Assumes churn is constant and a customer pays at the start of each month.",
+      "status": "changed",
+      "source": ""
+    },
+    {
+      "id": "C6",
+      "line": 5,
+      "text": "nobody ever cancels an annual plan early, I have never seen it.",
+      "type": "general",
+      "flags": [
+        "absolute",
+        "unsupported"
+      ],
+      "test": "",
+      "result": "No refund or cancellation log at hand; needs the log. Goes in unchecked.",
+      "status": "open",
+      "source": ""
+    },
+    {
+      "id": "C7",
+      "line": 5,
+      "text": "cash up front also means we can hire earlier, maybe in march, although I do not know what the hire costs.",
+      "type": "definitional",
+      "flags": [
+        "hedged",
+        "unsupported"
+      ],
+      "test": "",
+      "result": "Hire cost unknown; cannot say what March allows.",
+      "status": "open",
+      "source": ""
+    },
+    {
+      "id": "C8",
+      "line": 7,
+      "text": "the real reason people leave is support tickets, I think.",
+      "type": "general",
+      "flags": [
+        "hedged",
+        "unsupported"
+      ],
+      "test": "",
+      "result": "Needs the ticket counts for churned vs retained customers ([CHECK] in the dump).",
+      "status": "open",
+      "source": ""
+    },
+    {
+      "id": "C9",
+      "line": 7,
+      "text": "or maybe the ones who leave open tickets first because they are already leaving.",
+      "type": "causal",
+      "flags": [
+        "hedged",
+        "unsupported"
+      ],
+      "test": "",
+      "result": "Direction of cause unknown; same data as C8, plus the dates of the tickets against the cancellation dates.",
+      "status": "open",
+      "source": ""
+    },
+    {
+      "id": "C10",
+      "line": 9,
+      "text": "they would have to pay 278 dollars at once instead of 29.",
+      "type": "quant",
+      "flags": [
+        "unsupported"
+      ],
+      "test": "calc",
+      "result": "29 x 12 x 0.8 = 278.40, so \"278 dollars\" is right after rounding.",
+      "status": "holds",
+      "source": ""
+    },
+    {
+      "id": "C11",
+      "line": 9,
+      "text": "that is nine months of the monthly price, so maybe less people sign up.",
+      "type": "comparative",
+      "flags": [
+        "hedged",
+        "unsupported"
+      ],
+      "test": "calc",
+      "result": "278.40 / 29 = 9.6 months of monthly price, not nine.",
+      "status": "changed",
+      "source": ""
+    },
+    {
+      "id": "C12",
+      "line": 9,
+      "text": "also competitors all do annual, I guess, everyone knows that.",
+      "type": "general",
+      "flags": [
+        "absolute",
+        "hedged",
+        "handwave",
+        "unsupported"
+      ],
+      "test": "",
+      "result": "No source and a hand-wave (\"everyone knows\"). Replace with a check of 3 named competitors' pricing pages.",
+      "status": "dropped",
+      "source": ""
+    },
+    {
+      "id": "C13",
+      "line": 9,
+      "text": "anyway I should look at it.",
+      "type": "normative",
+      "flags": [
+        "unsupported"
+      ],
+      "test": "",
+      "result": "Not a claim; it is a to-do.",
+      "status": "dropped",
+      "source": ""
+    }
+  ]
+}

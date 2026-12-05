@@ -1,0 +1,73 @@
+{
+  "skill": "semtessera",
+  "date": "2026-12-05",
+  "model": "claude-haiku (alias haiku)",
+  "method": "claude -p with all plugins in plugins/ loaded at once via --plugin-dir, --setting-sources '', --strict-mcp-config, --allowedTools Skill, --max-turns 3, ENABLE_CLAUDEAI_MCP_SERVERS=false; one run per query; fired = the skill's plugin was called through the Skill tool (a command of the same plugin counts). The other skills' descriptions were also being rewritten during the same session, so the set of competitors was not constant.",
+  "queries_written_for_this_test": true,
+  "before": {
+    "should": 2,
+    "fired": 0,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "after": {
+    "should": 2,
+    "fired": 1,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "results": [
+    {
+      "query": "I want an agent to read my inbox, reply to supplier emails and pay the invoices. What permissions should I give it and what could go wrong?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [
+          "semtessera:semtessera"
+        ],
+        "fired": true
+      },
+      "final_rewrite": {
+        "skills_called": [
+          "semtessera:semtessera"
+        ],
+        "fired": true
+      }
+    },
+    {
+      "query": "Which steps of our weekly reporting process can I safely hand to an AI agent and which should stay manual?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    },
+    {
+      "query": "Is this a good prompt? 'Summarize this article in 3 bullets.' How can I improve it?",
+      "should_fire": false,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    }
+  ]
+}

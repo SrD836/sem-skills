@@ -1,0 +1,12 @@
+# Round 1 grades: semlethe
+
+Blind grading by `sonnet`. Each answer was scored 0 or 1 on 14 checks (`criteria.md`). One run per cell, so expect spread.
+
+| Model and condition | Mean score | Per scenario |
+|---|---|---|
+| haiku baseline | 8.7 / 14 | A: 9/14, B: 11/14, C: 6/14 |
+| haiku with skill | 9.3 / 14 | A: 7/14, B: 13/14, C: 8/14 |
+| sonnet baseline | 9.0 / 14 | A: 8/14, B: 11/14, C: 8/14 |
+| sonnet with skill | 10.3 / 14 | A: 9/14, B: 14/14, C: 8/14 |
+
+## Notes from the grader

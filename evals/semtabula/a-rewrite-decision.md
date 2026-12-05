@@ -1,0 +1,5 @@
+I manage a team of 6 engineers. We have to decide by Thursday whether to rewrite our 11-year-old checkout service. I have been going back and forth for two weeks, and every time I try to write it up it comes out as a list of pros and cons that settles nothing. Here is what is in my head, unedited:
+
+"We should rewrite it. The old service eats about 30% of our time on incidents. In the last 6 months we had 9 incidents, each took about 5 hours and 3 engineers. Everyone on the team agrees the rewrite is cheaper in the long run, and nobody wants to touch the old code. Every outage comes from the legacy service, I think, although now that I look at the list, 4 of the 9 were the payment provider being down. A rewrite is about 4 months for the whole team. A productive engineer gives us about 130 hours a month. After the rewrite, incidents should basically go away. Also the new stack is more fun, which helps hiring."
+
+I want to end up with something that actually clarifies what I think, not a document that only looks decisive. Tell me how to do that, step by step, starting now.

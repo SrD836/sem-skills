@@ -1,0 +1,14 @@
+{"tools": [
+ {"name": "edit_file", "description": "Edit a file. Prefer small targeted edits over full rewrites. Example: edit_file(path='a.py', old='x', new='y')",
+  "parameters": {"type": "object", "properties": {"path": {"type": "string"}, "old": {"type": "string"}, "new": {"type": "string"}}, "required": ["path", "old", "new"], "additionalProperties": false}},
+ {"name": "update_plan", "description": "Track steps. Keep one item in_progress.",
+  "parameters": {"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"title": {"type": "string"}, "status": {"type": "string", "description": "one of 'pending', 'in_progress', 'done' or 'skipped'"}}, "required": ["title", "status"]}}}, "required": ["steps"]}},
+ {"name": "grep_search", "description": "Search the repository for a text pattern and return matching lines with file names.",
+  "parameters": {"type": "object", "properties": {"pattern": {"type": "string"}}, "required": ["pattern"], "additionalProperties": false}},
+ {"name": "find_files", "description": "Search the repository for files by name pattern and return matching file names.",
+  "parameters": {"type": "object", "properties": {"pattern": {"type": "string"}}, "required": ["pattern"], "additionalProperties": false}},
+ {"name": "search_code", "description": "Search the repository for a text pattern and return matching lines with file names and context.",
+  "parameters": {"type": "object", "properties": {"query": {"type": "string"}}, "required": ["query"], "additionalProperties": false}},
+ {"name": "run_shell", "description": "Run a shell command in the repository and return its output.",
+  "parameters": {"type": "object", "properties": {"command": {"type": "string"}}, "required": ["command"], "additionalProperties": false}}
+]}

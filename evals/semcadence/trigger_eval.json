@@ -1,0 +1,82 @@
+[
+  {
+    "query": "How does the X algorithm decide what goes in the For You feed? I want to grow my account.",
+    "should_trigger": true
+  },
+  {
+    "query": "A thread says one report cancels 468 likes on X. Is that true?",
+    "should_trigger": true
+  },
+  {
+    "query": "I have 3 hours a week for X. How should I split them between posting, quoting and replying?",
+    "should_trigger": true
+  },
+  {
+    "query": "Here are my last 20 posts with views and bookmarks. Which one should I turn into an X Article?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it true that X gives a penalty if you post more than 4 times a day?",
+    "should_trigger": true
+  },
+  {
+    "query": "What are the weights X uses for likes, replies and shares in its open source code?",
+    "should_trigger": true
+  },
+  {
+    "query": "I schedule 30 posts every Sunday. Is that a good way to grow on X?",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me plan a content week on X for my small account and tell me which growth hacks are real.",
+    "should_trigger": true
+  },
+  {
+    "query": "Someone says the best time to post on X is 8am. Is there any proof?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to quote viral posts to get noticed. What makes a quote post work?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I write a cover letter for a marketing job?",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan a week of Instagram Reels for my bakery.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the best way to buy followers on X?",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how the PageRank algorithm works.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a thread about my product launch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me plan a one-hour-a-day deep work routine.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I run paid ads on X for my app?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize the history of Twitter's ownership changes.",
+    "should_trigger": false
+  },
+  {
+    "query": "What should I post on LinkedIn to get a job?",
+    "should_trigger": false
+  },
+  {
+    "query": "Forecast how many followers I will have in 6 months if I post daily.",
+    "should_trigger": false
+  }
+]

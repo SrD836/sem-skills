@@ -1,0 +1,220 @@
+[
+ {
+  "consulta": "I have 5 hours a week to grow my X account about woodworking. How should I split the time between posting, quoting and replying?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have 5 hours a week to grow my X account about woodworking. How should I split the time between posting, quoting and replying?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have 5 hours a week to grow my X account about woodworking. How should I split the time between posting, quoting and replying?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Someone posted a thread saying one block cancels 300 likes in the X algorithm and that you must never put links in a post. Is any of that really in the open-sourced code?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Someone posted a thread saying one block cancels 300 likes in the X algorithm and that you must never put links in a post. Is any of that really in the open-sourced code?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Someone posted a thread saying one block cancels 300 likes in the X algorithm and that you must never put links in a post. Is any of that really in the open-sourced code?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Plan a Facebook ads campaign with a 500 dollar budget for my bakery's grand opening.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Plan a Facebook ads campaign with a 500 dollar budget for my bakery's grand opening.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Plan a Facebook ads campaign with a 500 dollar budget for my bakery's grand opening.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have 5 hours a week to grow my X account about woodworking. How should I split the time between posting, quoting and replying?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I have 5 hours a week to grow my X account about woodworking. How should I split the time between posting, quoting and replying?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I have 5 hours a week to grow my X account about woodworking. How should I split the time between posting, quoting and replying?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Someone posted a thread saying one block cancels 300 likes in the X algorithm and that you must never put links in a post. Is any of that really in the open-sourced code?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Someone posted a thread saying one block cancels 300 likes in the X algorithm and that you must never put links in a post. Is any of that really in the open-sourced code?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semcadence:semcadence"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Someone posted a thread saying one block cancels 300 likes in the X algorithm and that you must never put links in a post. Is any of that really in the open-sourced code?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Plan a Facebook ads campaign with a 500 dollar budget for my bakery's grand opening.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Plan a Facebook ads campaign with a 500 dollar budget for my bakery's grand opening.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Plan a Facebook ads campaign with a 500 dollar budget for my bakery's grand opening.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ }
+]

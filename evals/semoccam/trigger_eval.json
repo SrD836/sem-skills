@@ -1,0 +1,82 @@
+[
+ {
+  "query": "We are moving our coding agent to a newer model. Which of our rules and prompts can we delete?",
+  "should_trigger": true
+ },
+ {
+  "query": "Should I delete my AGENTS.md and CLAUDE.md files? Someone said newer models do not need them.",
+  "should_trigger": true
+ },
+ {
+  "query": "My system prompt says never add comments and my user file says always write docstrings. How do I fix the conflict?",
+  "should_trigger": true
+ },
+ {
+  "query": "Should I remove the few-shot examples from my tool definitions?",
+  "should_trigger": true
+ },
+ {
+  "query": "When should my agent compact its context, and is a handoff file better?",
+  "should_trigger": true
+ },
+ {
+  "query": "Here is a thread of five habits for working with a new model. Do they hold up?",
+  "should_trigger": true
+ },
+ {
+  "query": "Audit the instruction files of my agent team and tell me what to cut, keep or move.",
+  "should_trigger": true
+ },
+ {
+  "query": "How do I test that removing a rule did not make my agent worse?",
+  "should_trigger": true
+ },
+ {
+  "query": "Trim my GEMINI.md; it has grown for a year and I do not know what is still needed.",
+  "should_trigger": true
+ },
+ {
+  "query": "We have 31 tools and three of them do almost the same search. What should we do?",
+  "should_trigger": true
+ },
+ {
+  "query": "Write a Python function that parses ISO dates.",
+  "should_trigger": false
+ },
+ {
+  "query": "Which model is cheapest for summarising documents?",
+  "should_trigger": false
+ },
+ {
+  "query": "Help me write my first system prompt for a customer support bot.",
+  "should_trigger": false
+ },
+ {
+  "query": "Fix this failing unit test in my repository.",
+  "should_trigger": false
+ },
+ {
+  "query": "Design a long-term memory for my agent that survives between sessions.",
+  "should_trigger": false
+ },
+ {
+  "query": "Translate this paragraph into French.",
+  "should_trigger": false
+ },
+ {
+  "query": "Compare two laptops for video editing.",
+  "should_trigger": false
+ },
+ {
+  "query": "Explain what a context window is to a beginner.",
+  "should_trigger": false
+ },
+ {
+  "query": "Plan my posting schedule for next week.",
+  "should_trigger": false
+ },
+ {
+  "query": "What is the capital of Australia?",
+  "should_trigger": false
+ }
+]

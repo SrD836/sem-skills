@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sem-skills-template",
+  "description": "Template for a new skill. Not published.",
+  "owner": {
+    "name": "Semanalia",
+    "url": "https://semanalia.com"
+  },
+  "metadata": {
+    "description": "Template for a new skill. Not published.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "semexample",
+      "source": "./plugins/semexample",
+      "description": "Check a to-do list against the hours you really have and say which tasks will not fit. Use when the user says \"will I finish all this today?\", \"is my list realistic?\" or \"what should I drop?\". Do not use for project planning over weeks or for calendar scheduling.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": [
+        "planning",
+        "to-do",
+        "example"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+I am a freelance bookkeeper. I want an AI agent to read my shared client inbox, pull the invoices out of emails, enter them in my accounting software, pay supplier invoices under 500 euros automatically, and send reminder emails to clients who are late. I get about 25 invoices a day and each takes me 3 minutes. What should I let it do on its own?

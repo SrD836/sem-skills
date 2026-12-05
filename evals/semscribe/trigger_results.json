@@ -1,0 +1,69 @@
+{
+  "skill": "semscribe",
+  "date": "2026-12-05",
+  "model": "claude-haiku (alias haiku)",
+  "method": "claude -p with all plugins in plugins/ loaded at once via --plugin-dir, --setting-sources '', --strict-mcp-config, --allowedTools Skill, --max-turns 3, ENABLE_CLAUDEAI_MCP_SERVERS=false; one run per query; fired = the skill's plugin was called through the Skill tool (a command of the same plugin counts). The other skills' descriptions were also being rewritten during the same session, so the set of competitors was not constant.",
+  "queries_written_for_this_test": true,
+  "before": {
+    "should": 2,
+    "fired": 0,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "after": {
+    "should": 2,
+    "fired": 0,
+    "should_not": 1,
+    "false_fires": 0
+  },
+  "results": [
+    {
+      "query": "My coding agent forgets the project conventions every session. How do I set up proper memory for it so it stops doing that?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    },
+    {
+      "query": "I tweaked my prompt and the score went from 71 to 74 on my 20 test cases. Did it really get better or is that just noise?",
+      "should_fire": true,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    },
+    {
+      "query": "Should I pick Claude or GPT for my customer support bot? Compare them for me.",
+      "should_fire": false,
+      "original_description": {
+        "skills_called": [],
+        "fired": false
+      },
+      "first_rewrite": {
+        "skills_called": [],
+        "fired": false
+      },
+      "final_rewrite": {
+        "skills_called": [],
+        "fired": false
+      }
+    }
+  ]
+}

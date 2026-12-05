@@ -1,0 +1,5 @@
+I saw this thread about learning guitar and I want to follow it. Is it worth it, and how would I do it? Here is the text I saved:
+
+> I went from zero to playing full songs in 30 days. You only need 3 hours a day. Rewatch the lessons until everything feels familiar, then take notes. The Feynman technique does the rest: explain each chord to a friend. Practice the same riff until it is perfect before you move on, and never skip a day. Anyone can learn anything in weeks if they use the right system. My course is 97 dollars and the first 100 buyers get the chord book free.
+
+About me: I am 41, I work full time, and I can realistically play about 1 hour on weekdays after 8 pm and 90 minutes on Saturdays, so 6.5 hours a week, not 21. I own an acoustic guitar that I have not touched in 2 years. I know the chords Em and G from a lesson years ago, but changing between them takes me about 10 seconds. My goal is to play one song for my daughter's birthday party in 10 weeks (70 days): "Knockin' on Heaven's Door", with 4 chords (G, D, Am, C). I have no teacher, but a friend plays guitar and said he is happy to listen once a week.

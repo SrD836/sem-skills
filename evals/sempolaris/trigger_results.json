@@ -1,0 +1,79 @@
+{
+  "skill": "sempolaris",
+  "model": "claude-haiku (alias haiku)",
+  "date": "2026-12-05",
+  "runs_per_query": 1,
+  "method": "claude -p with all plugins of the repository loaded at once (--plugin-dir each, semferris excluded), --allowedTools Skill, --max-turns 3, --setting-sources empty, --strict-mcp-config, ENABLE_CLAUDEAI_MCP_SERVERS=false; fired = the Skill tool was called with this skill's name; plugin_fired also counts the plugin's slash command called through the Skill tool",
+  "note": "one sample per query: a sanity check, not a rate. 'before' = description published at commit 7b7b271; 'after' = final description of this version; 'after_variant_always_use' = an earlier wording (starting 'Always use this skill when') run the same day, kept to show the spread between wordings and runs.",
+  "results": [
+    {
+      "query": "I work night shifts and want more time for my craft and my family, but my weeks are chaos. Turn my values into rules for a weekly plan and a way to check each Sunday how it went.",
+      "should_trigger": true,
+      "before": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "sempolaris:sempolaris"
+        ]
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "sempolaris:sempolaris"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "sempolaris:sempolaris"
+        ]
+      }
+    },
+    {
+      "query": "Help me build a personal compass: values, a few rules for saying no, and a weekly review I can actually keep.",
+      "should_trigger": true,
+      "before": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "sempolaris:sempolaris"
+        ]
+      },
+      "after": {
+        "fired": false,
+        "plugin_fired": true,
+        "calls": [
+          "sempolaris:steer"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "sempolaris:sempolaris"
+        ]
+      }
+    },
+    {
+      "query": "Make me a weekly meal plan for two people with a budget of 80 euros.",
+      "should_trigger": false,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after_variant_always_use": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      }
+    }
+  ]
+}

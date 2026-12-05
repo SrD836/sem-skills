@@ -1,0 +1,6 @@
+{
+  "name": "Robot cross-dock pricing, ILLUSTRATIVE numbers (not market data)",
+  "note": "Use with: compare_models.py crossdock-pricing.json --job-cost crossdock-illustrative.json. The market price per job is invented. Shares and discounts are left to the script's placeholder defaults, which it lists as assumptions.",
+  "incumbent_cost_per_job": 3.20,
+  "market_price_per_job": 4.50
+}

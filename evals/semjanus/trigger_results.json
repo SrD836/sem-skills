@@ -1,0 +1,79 @@
+{
+  "skill": "semjanus",
+  "model": "claude-haiku (alias haiku)",
+  "date": "2026-12-05",
+  "runs_per_query": 1,
+  "method": "claude -p with all plugins of the repository loaded at once (--plugin-dir each, semferris excluded), --allowedTools Skill, --max-turns 3, --setting-sources empty, --strict-mcp-config, ENABLE_CLAUDEAI_MCP_SERVERS=false; fired = the Skill tool was called with this skill's name; plugin_fired also counts the plugin's slash command called through the Skill tool",
+  "note": "one sample per query: a sanity check, not a rate. 'before' = description published at commit 7b7b271; 'after' = final description of this version; 'after_variant_always_use' = an earlier wording (starting 'Always use this skill when') run the same day, kept to show the spread between wordings and runs.",
+  "results": [
+    {
+      "query": "I told myself I would change careers this year and by December I have done nothing. My friends say I am just scared. How do I work out what is really going on and set one goal that sticks?",
+      "should_trigger": true,
+      "before": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semjanus:semjanus"
+        ]
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semjanus:semjanus"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semjanus:semjanus"
+        ]
+      }
+    },
+    {
+      "query": "I keep saying I want to write a book but never do. Help me find what is actually blocking me and plan the next 12 weeks.",
+      "should_trigger": true,
+      "before": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semjanus:semjanus"
+        ]
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semjanus:semjanus"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semjanus:semjanus"
+        ]
+      }
+    },
+    {
+      "query": "Give me a 4-week beginner running plan with three runs a week.",
+      "should_trigger": false,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after_variant_always_use": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      }
+    }
+  ]
+}

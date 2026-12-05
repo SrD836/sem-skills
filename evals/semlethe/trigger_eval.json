@@ -1,0 +1,98 @@
+[
+  {
+    "query": "My agent's memory folder has 300 notes and it keeps trusting an old one. Can you audit it?",
+    "should_trigger": true
+  },
+  {
+    "query": "How should I design long-term memory for a multi-agent system that reviews contracts?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is 'dreaming' for AI agents and should I run it on my notes?",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit my MEMORY.md, it is 400 lines and the agent ignores half of it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I build a wiki for my agent over 20,000 documents?",
+    "should_trigger": true
+  },
+  {
+    "query": "My coding agent writes a note for every file it opens. Is that a good memory strategy?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I check that my agent's notes are still true against its transcripts?",
+    "should_trigger": true
+  },
+  {
+    "query": "I want my agent to learn from experience between sessions. What should it save and what should it forget?",
+    "should_trigger": true
+  },
+  {
+    "query": "Clean up my agent's memory without losing the facts that are right.",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I test whether giving my agent a memory folder actually improves its results?",
+    "should_trigger": true
+  },
+  {
+    "query": "Two of my agent's notes contradict each other. How do I decide which one is right?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is a vector database the right way to give my support agent persistent memory?",
+    "should_trigger": true
+  },
+  {
+    "query": "Summarise this long chat so I can continue it in a new window.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I turn off memory in the ChatGPT app?",
+    "should_trigger": false
+  },
+  {
+    "query": "Fine-tune a small model on my support tickets.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a RAG search over our PDF manuals, read-only, no writes.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the best way to chunk documents for embeddings?",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how attention works in transformers.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a Python script that backs up my Documents folder.",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me write a prompt that makes the model answer in French.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I compact my context window in Claude Code?",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my React component for accessibility problems.",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan my week so I can protect an hour of deep work.",
+    "should_trigger": false
+  },
+  {
+    "query": "Check my project for quantum-vulnerable cryptography.",
+    "should_trigger": false
+  }
+]

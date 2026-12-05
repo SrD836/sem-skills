@@ -1,0 +1,10 @@
+{
+  "name": "semscribe",
+  "version": "1.1.0",
+  "description": "Turn one job you repeat with an AI agent into a written setup (brief, short memory folder, one-page skill, pass/fail test) and score changes with their noise, so you can tell a real gain from luck. Use when the user says \"my agent keeps forgetting things\", \"how do I get better results from my agent?\", \"write a skill for my weekly task\", \"did my prompt change really help?\", \"is this overnight improvement loop worth it?\", or pastes a guide on AGENTS.md, skills or evals. Do not use for choosing between AI products, fine-tuning models or judging one answer once.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/007-dangerously-good-ai-agents/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["agents", "evals", "memory", "skills", "prompting"]
+}

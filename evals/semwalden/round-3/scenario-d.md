@@ -1,0 +1,1 @@
+A newsletter I read says 2 hours of deep work every morning builds a one-person business in a year. The author sells a 299 euro course. I am a teacher, school starts at 8, I have two kids, and I have about 40 free minutes after 9 pm. I want to write a children's book. Should I follow the routine?

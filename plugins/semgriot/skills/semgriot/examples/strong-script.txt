@@ -1,0 +1,9 @@
+# Same workshop, second draft. Used to test beats.py.
+LOGLINE: A potter drops the first mug she ever sold and shows what she did with the pieces.
+PRODUCT: Arcilla
+[0:00-0:02] Why is there a cracked mug on the shelf of our workshop? {S:crack}
+[0:02-0:05] Because in 1998 it was the first one we sold, BUT it came back with a crack.
+[0:05-0:09] THEREFORE Marta changed how she dries the clay, three days instead of one.
+[0:09-0:14] BUT the new method failed twice before it worked: 11 mugs lost in March.
+[0:14-0:19] THEREFORE she kept the cracked one, so every new batch is checked against it.
+[0:19-0:25] That is why the mug you buy is dried for 3 days. This ad is for our own shop. {P:crack}

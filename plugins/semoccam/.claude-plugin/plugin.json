@@ -1,0 +1,10 @@
+{
+  "name": "semoccam",
+  "version": "1.0.1",
+  "description": "Cut an AI agent's instructions, tools and context down to what the model still needs, and prove each cut with a test. Use when the user wants to shorten, audit or clean an agent instruction file (AGENTS.md, CLAUDE.md, GEMINI.md, a system prompt), asks which lines actually matter or which rules to delete, is moving the agent to a new model, says sessions get worse after compaction, or asks what a handoff file should hold. Use it instead of answering from general knowledge. Do not use for writing a first prompt, fixing one bad answer, choosing a model, or designing persistent memory.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/020-habits-gemini-4-neon/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["agents", "context-engineering", "prompts", "evals", "compaction"]
+}

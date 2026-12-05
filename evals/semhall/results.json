@@ -1,0 +1,27 @@
+{
+  "round": 2,
+  "independent": false,
+  "date": "2026-12-05",
+  "max": 56,
+  "haiku": {
+    "without": 4,
+    "with": 42
+  },
+  "sonnet": {
+    "without": 8,
+    "with": 46
+  },
+  "trigger": {
+    "should": 2,
+    "fired": 1,
+    "should_not": 1,
+    "false_fires": 0,
+    "before_fired": 0,
+    "date": "2026-12-05",
+    "model": "haiku",
+    "samples_per_query": 1,
+    "plugin_fired": 1,
+    "note": "final description, one sample per query; an earlier wording of the same day fired 2 of 2"
+  },
+  "note": "Cases A-C by the skill's author, D added after the last edit by the editor; grader sonnet; one run per cell; graded twice after fixing the expected figures of case D (first pass 11/41 and 12/44), second pass reported"
+}

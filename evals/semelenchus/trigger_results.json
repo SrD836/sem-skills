@@ -1,0 +1,212 @@
+[
+ {
+  "consulta": "I have watched about 40 hours of Spanish lessons on YouTube and still freeze when someone talks to me. I have a job interview in Madrid in 8 weeks. What should I do differently?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semelenchus:semelenchus"
+  ],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have watched about 40 hours of Spanish lessons on YouTube and still freeze when someone talks to me. I have a job interview in Madrid in 8 weeks. What should I do differently?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have watched about 40 hours of Spanish lessons on YouTube and still freeze when someone talks to me. I have a job interview in Madrid in 8 weeks. What should I do differently?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Make me a plan to learn SQL in a month. I keep rereading my notes but I cannot write a query from scratch.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Make me a plan to learn SQL in a month. I keep rereading my notes but I cannot write a query from scratch.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Make me a plan to learn SQL in a month. I keep rereading my notes but I cannot write a query from scratch.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semelenchus:semelenchus"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Explain how a B-tree index works in PostgreSQL and when it is not used.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Explain how a B-tree index works in PostgreSQL and when it is not used.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "Explain how a B-tree index works in PostgreSQL and when it is not used.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "despues"
+ },
+ {
+  "consulta": "I have watched about 40 hours of Spanish lessons on YouTube and still freeze when someone talks to me. I have a job interview in Madrid in 8 weeks. What should I do differently?",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I have watched about 40 hours of Spanish lessons on YouTube and still freeze when someone talks to me. I have a job interview in Madrid in 8 weeks. What should I do differently?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semelenchus:semelenchus"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "I have watched about 40 hours of Spanish lessons on YouTube and still freeze when someone talks to me. I have a job interview in Madrid in 8 weeks. What should I do differently?",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semelenchus:semelenchus"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Make me a plan to learn SQL in a month. I keep rereading my notes but I cannot write a query from scratch.",
+  "debia": true,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Make me a plan to learn SQL in a month. I keep rereading my notes but I cannot write a query from scratch.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semelenchus:semelenchus"
+  ],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Make me a plan to learn SQL in a month. I keep rereading my notes but I cannot write a query from scratch.",
+  "debia": true,
+  "disparo": true,
+  "skills_invocadas": [
+   "semelenchus:semelenchus"
+  ],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Explain how a B-tree index works in PostgreSQL and when it is not used.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 1,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Explain how a B-tree index works in PostgreSQL and when it is not used.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 2,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ },
+ {
+  "consulta": "Explain how a B-tree index works in PostgreSQL and when it is not used.",
+  "debia": false,
+  "disparo": false,
+  "skills_invocadas": [],
+  "repeticion": 3,
+  "fecha": "2026-12-05",
+  "modelo": "haiku",
+  "plugins_cargados": 21,
+  "momento": "antes"
+ }
+]

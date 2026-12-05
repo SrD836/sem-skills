@@ -1,0 +1,11 @@
+flow,action,kind,audience,reversible,untrusted_input,data,current
+bookings,read new booking requests in the shared inbox,read,me,yes,yes,personal,auto
+bookings,read stylist calendars,read,team,yes,no,none,auto
+bookings,draft a reply with proposed slots,draft,customers,yes,yes,personal,auto
+bookings,create a calendar entry,write,team,yes,yes,personal,auto
+bookings,send the booking confirmation,send,customers,no,yes,personal,auto
+bookings,refund the 15 euro deposit after a cancellation,pay,customers,no,yes,financial,auto
+bookings,change its own booking rules after a complaint,self_edit,team,partly,yes,none,auto
+reviews,read new Google reviews,read,me,yes,yes,none,auto
+reviews,publish a public reply to a review,publish,public,no,yes,none,auto
+reviews,look up the customer's visit history,read,me,yes,no,personal,auto

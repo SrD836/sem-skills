@@ -1,0 +1,22 @@
+[
+  { "query": "I read that one hour every morning for a year will change my life. Should I follow that routine? I work full time and have two kids.", "should_trigger": true },
+  { "query": "How do I protect an hour a day for my own project when I have a 9 to 5 and a long commute?", "should_trigger": true },
+  { "query": "Is the morning really the best time to do focused work? I am a night owl.", "should_trigger": true },
+  { "query": "Someone on X says you can make 10k a month with 1 hour a day before work. Help me plan it, I want to quit my job.", "should_trigger": true },
+  { "query": "Here is a thread about a deep work routine that went viral. Is it worth copying or is it a sales funnel?", "should_trigger": true },
+  { "query": "I want to start a side project but I never have time. Make me a plan I can actually keep.", "should_trigger": true },
+  { "query": "I work rotating shifts and want to write a book. How do I block focused time?", "should_trigger": true },
+  { "query": "The 5am club promises a new life. How many hours would I really get out of it in a year if I have weekends with the kids?", "should_trigger": true },
+  { "query": "Should I follow this productivity guru's morning routine? Check what he is selling.", "should_trigger": true },
+  { "query": "I keep failing to make a daily writing habit stick. How should I set up my first four weeks?", "should_trigger": true },
+  { "query": "I feel exhausted all the time and cannot concentrate. Do I have burnout or ADHD?", "should_trigger": false },
+  { "query": "Write a morning routine poem for my blog.", "should_trigger": false },
+  { "query": "How much will my Etsy shop earn in its first year if I post every day?", "should_trigger": false },
+  { "query": "Is my startup idea for a meal-planning app good enough to raise money?", "should_trigger": false },
+  { "query": "My employer says I cannot do side work. Is the clause legal in Spain?", "should_trigger": false },
+  { "query": "Re-plan our engineering roadmap for AI coding agents.", "should_trigger": false },
+  { "query": "Summarize the book Deep Work by Cal Newport in five bullet points.", "should_trigger": false },
+  { "query": "Which time tracking app is best for a team of 20?", "should_trigger": false },
+  { "query": "How do I calculate my tax on freelance income of 30,000 euros?", "should_trigger": false },
+  { "query": "Give me a 30 minute workout I can do before work.", "should_trigger": false }
+]

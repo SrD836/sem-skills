@@ -1,0 +1,7 @@
+We are a team of 3 with a language-learning app. We have 900 followers on short video and a median of 310 views per video (best ever 2,600). About 1.2% of viewers visit our app page, and 4% of those install. We can make 3 videos a week for 6 weeks (18 in total) and have no ad budget; this is our own product.
+
+I read a viral article by an agency owner who says: copy a format that already goes viral and put your brand inside it ("format steal"), open a question in the first 2 seconds, show a credential in the first 2 seconds because "the brain accepts it without checking", make it about the viewer's life, pay off everything you set up, and make people want to send it because "people only share what makes them look good". He claims "over 4 billion views", 1.8 million views for a single restaurant video and a food brand that "did over 900 million views in 12 months".
+
+My plan: use the "Can I ask a stranger to teach me a phrase?" street-interview format. In the first 2 seconds, show our founder with the caption "Linguist, ex-Cambridge" (he did a 5-day summer course there in 2017). Say "the #1 language app in Spain" (we are ranked about 40th in our category). Add a countdown "only 100 free lifetime accounts left" (we have no cap). Tell the story of "Marta, who learned Italian in 30 days with us" (she is a friend who used the app for 2 weeks).
+
+Review the plan, fix what needs fixing, tell me what we can honestly expect over the 6 weeks, whether an A/B test of format against our normal videos is possible with 18 videos, and whether we should go ahead.

@@ -1,0 +1,23 @@
+[
+  {"query": "I want an AI agent to read my inbox and book appointments for my salon. What permissions should it get?", "should_trigger": true},
+  {"query": "Is it safe to let my bot send emails and issue refunds by itself?", "should_trigger": true},
+  {"query": "Audit the permissions of my coding agent settings. Here is the folder.", "should_trigger": true},
+  {"query": "We have a team of bots with routines on a schedule. What should they be allowed to do without asking?", "should_trigger": true},
+  {"query": "Here is a viral article saying bots can automate anything you do on a computer. Does it hold up?", "should_trigger": true},
+  {"query": "How many clean test runs do I need before I let my agent run alone?", "should_trigger": true},
+  {"query": "My agent reads customer reviews and emails customers. How do I stop someone from planting instructions in a review?", "should_trigger": true},
+  {"query": "Which of my business tasks are worth automating with an AI agent, and which need a human in the loop?", "should_trigger": true},
+  {"query": "Set up approval rules for my bot: which actions should always ask first?", "should_trigger": true},
+  {"query": "Write a one-page charter that says what my agent may do, what it must ask about, and how I can switch it off.", "should_trigger": true},
+  {"query": "Can I let an agent edit its own instructions so it improves over time?", "should_trigger": true},
+  {"query": "Write a Python function that parses ISO dates.", "should_trigger": false},
+  {"query": "Which payment provider has the lowest fees for a small shop?", "should_trigger": false},
+  {"query": "Translate this paragraph into Spanish.", "should_trigger": false},
+  {"query": "Explain how a transformer language model works.", "should_trigger": false},
+  {"query": "Help me write a cover letter for a marketing job.", "should_trigger": false},
+  {"query": "Review my Python code for a bug in the pagination logic.", "should_trigger": false},
+  {"query": "What will fall apart in my business if I stop maintaining it for three months?", "should_trigger": false},
+  {"query": "Summarise the plot of a novel I just read.", "should_trigger": false},
+  {"query": "Give me a recipe for lentil soup.", "should_trigger": false},
+  {"query": "Should I hire candidate A or candidate B? Here are their CVs.", "should_trigger": false}
+]

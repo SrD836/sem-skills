@@ -1,0 +1,10 @@
+{
+  "name": "semexample",
+  "version": "0.1.0",
+  "description": "Check a to-do list against the hours you really have and say which tasks will not fit. Use when the user says \"will I finish all this today?\", \"is my list realistic?\" or \"what should I drop?\". Do not use for project planning over weeks or for calendar scheduling.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["planning", "to-do", "example"]
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "op": "replace",
+    "file": "data-access/bigquery-revenue.md",
+    "find": "SUM(bookings_usd)",
+    "replace": "SUM(net_bookings_usd)",
+    "signals": [
+      "F-0001",
+      "F-0002"
+    ],
+    "evidence": "BigQuery error: Unrecognized name: bookings_usd at [1:70]; the column list of finance.bookings_daily shows net_bookings_usd",
+    "verified_by": "dry run of the new query returned 12 rows on 2026-12-04"
+  },
+  {
+    "op": "set",
+    "file": "data-access/bigquery-revenue.md",
+    "key": "verified",
+    "value": "2026-12-04",
+    "signals": [
+      "F-0001"
+    ],
+    "evidence": "Dry run of the query passed on 2026-12-04",
+    "verified_by": "dry run of the new query returned 12 rows on 2026-12-04"
+  },
+  {
+    "op": "replace",
+    "file": "skills/revenue-report/SKILL.md",
+    "find": "4. Header on every page: `Acme Finance | Revenue report`.",
+    "replace": "4. Header on every page: `Acme Confidential | Finance`.",
+    "signals": [
+      "C-0001"
+    ],
+    "evidence": "Trace run-381, message 14: the finance lead asked for the new header on every Acme document"
+  },
+  {
+    "op": "deprecate",
+    "file": "domain/glossary-2024.md",
+    "replaced_by": "domain/arr-definition.md",
+    "reason": "Its ARR definition disagrees with Finance policy FP-12.",
+    "signals": [
+      "F-0003"
+    ],
+    "evidence": "arr-definition: One-off services are not part of ARR. glossary-2024: Includes subscriptions and recurring services contracts."
+  }
+]

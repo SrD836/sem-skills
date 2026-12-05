@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Will I finish all this today? I have four free hours and nine things on my list.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is my to-do list realistic? Reply to the landlord, write the report, fix the login bug, call the bank.",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I drop from this list? I only have the afternoon.",
+    "should_trigger": true
+  },
+  {
+    "query": "I have 3 hours before the kids come home and 7 tasks. Does it fit?",
+    "should_trigger": true
+  },
+  {
+    "query": "Check my plan for tomorrow: 2 meetings, a draft to finish and 20 emails. Too much?",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is my Saturday list, can I really get through it by 6 pm?",
+    "should_trigger": true
+  },
+  {
+    "query": "I always overcommit. Look at this list and tell me what will not fit.",
+    "should_trigger": true
+  },
+  {
+    "query": "Be honest: can one person do all of this before Friday noon? List attached.",
+    "should_trigger": true
+  },
+  {
+    "query": "Sort my day: it is 2 pm, I stop at 6, and I have these five jobs.",
+    "should_trigger": true
+  },
+  {
+    "query": "Tell me which of these tasks to move to next week, I have two hours left today.",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan the next three months of my product launch.",
+    "should_trigger": false
+  },
+  {
+    "query": "Put these meetings into my Google Calendar.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a to-do list app in Python.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the best way to learn Spanish in a year?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this article about time management.",
+    "should_trigger": false
+  },
+  {
+    "query": "Give me a recipe for a quick dinner.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this pull request for bugs.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft an email asking my manager for a day off.",
+    "should_trigger": false
+  },
+  {
+    "query": "How many hours are there in 45 days?",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a weekly workout routine.",
+    "should_trigger": false
+  }
+]

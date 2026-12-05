@@ -1,0 +1,10 @@
+{
+  "name": "semlethe",
+  "version": "1.0.1",
+  "description": "Decide what an AI agent's memory keeps, prunes and consolidates, and audit a messy memory store. Use when the user says \"my agent forgets things between sessions\", \"MEMORY.md is a mess\", \"design a nightly dreaming job for agent memory\", \"how do we prune stale or duplicate notes\" or \"does memory actually help our agents\". Do not use for chat-history exports, building a vector database, or a notes app for people.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/016-agent-memory-dreaming/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["agent-memory", "dreaming", "context-engineering", "claude-code", "subagents"]
+}

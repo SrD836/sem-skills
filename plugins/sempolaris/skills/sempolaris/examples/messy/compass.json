@@ -1,0 +1,61 @@
+{
+  "person": "Messy example: every common mistake in one file (invented, not a real person)",
+  "week_hours_free": 6,
+  "slack_share": 0.2,
+  "values": [
+    {
+      "id": "v1",
+      "name": "Wealth",
+      "statement": "Earn 100000 euros by 2028",
+      "rules": [
+        {
+          "id": "r1",
+          "action": "Work on the online course",
+          "cadence": "daily",
+          "minutes": 60,
+          "cue": "whenever I have time",
+          "swap": "nothing",
+          "minimum_minutes": 45,
+          "minimum": "most of an hour"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "name": "Health",
+      "statement": "I want to feel strong and rested.",
+      "rules": []
+    },
+    {
+      "id": "v3",
+      "name": "Friends",
+      "statement": "I want to see my friends more.",
+      "rules": [
+        {
+          "id": "r2",
+          "action": "Run in the park",
+          "cadence": "sometimes",
+          "minutes": 40,
+          "cue": "7:00 at the park"
+        },
+        {
+          "id": "r3",
+          "action": "Evening call to a friend",
+          "cadence": "weekdays",
+          "minutes": 30,
+          "cue": "7:00 at the park",
+          "swap": "the news",
+          "minimum_minutes": 10,
+          "minimum": "a short message"
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "value": "v9",
+      "outcome": "Launch the course"
+    }
+  ]
+}

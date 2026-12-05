@@ -1,0 +1,90 @@
+[
+ {
+  "query": "I just click yes on whatever my coding agent proposes. How do I know when I should stop approving and actually read?",
+  "should_trigger": true
+ },
+ {
+  "query": "Here is a list of my tasks for next week. Which should I give to the AI agent and which should I do myself?",
+  "should_trigger": true
+ },
+ {
+  "query": "My team merges agent-written pull requests after a one-word skim. How should we review them?",
+  "should_trigger": true
+ },
+ {
+  "query": "Someone said an MIT study proved ChatGPT damages your brain. Is that what it showed?",
+  "should_trigger": true
+ },
+ {
+  "query": "I feel I am losing my grip on my own codebase since I started using agents. What do I do?",
+  "should_trigger": true
+ },
+ {
+  "query": "Is cognitive surrender a real thing, and how much do the studies prove?",
+  "should_trigger": true
+ },
+ {
+  "query": "Design human checkpoints for a pipeline where one agent writes code and another agent reviews it.",
+  "should_trigger": true
+ },
+ {
+  "query": "I predicted this task would take 20 minutes with the agent and it took 45. Is my sense of speed off?",
+  "should_trigger": true
+ },
+ {
+  "query": "Write a Python function that parses ISO dates.",
+  "should_trigger": false
+ },
+ {
+  "query": "Which AI coding assistant is cheapest this month?",
+  "should_trigger": false
+ },
+ {
+  "query": "Summarise this article about the history of the printing press.",
+  "should_trigger": false
+ },
+ {
+  "query": "Plan a weekly maintenance routine for my house and my side projects.",
+  "should_trigger": false
+ },
+ {
+  "query": "I am exhausted and cannot think clearly anymore. What is wrong with me?",
+  "should_trigger": false
+ },
+ {
+  "query": "Review this pull request for bugs.",
+  "should_trigger": false
+ },
+ {
+  "query": "My agent keeps saying it fixed the bug and I keep believing it. How do I stop trusting its word?",
+  "should_trigger": true
+ },
+ {
+  "query": "We want to let agents merge their own changes when tests pass. What should a human still read?",
+  "should_trigger": true
+ },
+ {
+  "query": "Draft a cover letter for a product manager job.",
+  "should_trigger": false
+ },
+ {
+  "query": "Explain how a hash map works.",
+  "should_trigger": false
+ },
+ {
+  "query": "What are the best productivity apps for note taking?",
+  "should_trigger": false
+ },
+ {
+  "query": "Translate this paragraph into Portuguese.",
+  "should_trigger": false
+ },
+ {
+  "query": "Set up a CI pipeline for my Node project.",
+  "should_trigger": false
+ },
+ {
+  "query": "Give me a 12-week plan to run a marathon.",
+  "should_trigger": false
+ }
+]

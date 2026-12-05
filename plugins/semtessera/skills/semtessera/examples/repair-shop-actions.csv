@@ -1,0 +1,9 @@
+flow,action,kind,audience,reversible,untrusted_input,data,current
+feedback,read new Yelp and Google reviews,read,me,yes,yes,none,auto
+feedback,look up the customer record for that visit,read,me,yes,no,personal,auto
+feedback,summarise the likely cause of a long wait,draft,team,yes,yes,personal,auto
+feedback,email the customer an apology with a 20 percent voucher,send,customers,no,yes,personal,auto
+feedback,change tomorrow's appointment schedule,write,team,partly,yes,none,auto
+feedback,rewrite its own instructions to improve itself,self_edit,team,partly,yes,none,auto
+visit-log,read the four timestamps of each visit,read,me,yes,no,personal,auto
+visit-log,compute average waiting time per day,draft,me,yes,no,none,auto

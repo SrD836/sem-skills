@@ -1,0 +1,18 @@
+{
+  "name": "sembosun",
+  "version": "1.1.0",
+  "description": "Turn what you have to keep up (projects, routines, a business, friendships, AI agents) into a one-page maintenance sheet that says what to maintain, what to let rot, and the smallest dose of upkeep. Use when the user says \"my side projects keep dying\", \"what will fall apart if I stop\", \"what should I let go of\", \"my automations or agents drifted\", \"is this maintenance plan realistic\", or pastes an essay on entropy or upkeep. Do not use for medical, legal, tax or investment advice, one-off project plans with no upkeep, or judging a single decision.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/014-assume-entropy/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "maintenance",
+    "entropy",
+    "habits",
+    "agents",
+    "planning"
+  ]
+}

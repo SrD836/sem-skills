@@ -1,0 +1,12 @@
+{
+  "name": "Night-shift office cleaning robots, ILLUSTRATIVE answers",
+  "note": "The throughput example (an office cleaned twice as fast still needs cleaning once a night) is the one the post gives. The other answers are invented to show the format.",
+  "tests": {
+    "labor_constraint": {"score": 1, "evidence": "Cleaning firms say they struggle to staff night shifts (claim by one operator, not measured)."},
+    "fragmentation": {"score": 2, "evidence": "Hundreds of small cleaning contractors in the metro area, none above 5% of buildings (own count from business registry, 2026)."},
+    "slow_incumbents": {"score": 1, "evidence": "Few contractors own any automation, but several lease from larger vendors."},
+    "throughput": {"score": 0, "evidence": "Demand is fixed: a building needs one clean per night. Faster cleaning lowers cost but sells no extra cleans."}
+  },
+  "external_cost_share": 0.1,
+  "capabilities": {"win_customers": true, "price_jobs": true, "finance_insure_fleet": false, "field_operations": true}
+}

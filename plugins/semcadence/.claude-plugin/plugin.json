@@ -1,0 +1,18 @@
+{
+  "name": "semcadence",
+  "version": "1.0.1",
+  "description": "Plan a week of posting on X and check growth advice against what X's published For You code says. Use when the user asks \"how do I grow on X?\", \"how does the X algorithm weigh likes, replies and reports?\", \"how should I split a few hours between posting, quoting and replying?\", or pastes a thread of \"algorithm hacks\" and asks if it is true. Do not use for paid ads, buying followers or engagement, political campaigns, other platforms, or forecasting followers, views or income.",
+  "author": {
+    "name": "Semanalia"
+  },
+  "homepage": "https://semanalia.com/posts/010-growing-on-x-open-code/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": [
+    "x",
+    "twitter",
+    "growth",
+    "content-planning",
+    "algorithm"
+  ]
+}

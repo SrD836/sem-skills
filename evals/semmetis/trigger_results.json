@@ -1,0 +1,75 @@
+{
+  "skill": "semmetis",
+  "model": "claude-haiku (alias haiku)",
+  "date": "2026-12-05",
+  "runs_per_query": 1,
+  "method": "claude -p with all plugins of the repository loaded at once (--plugin-dir each, semferris excluded), --allowedTools Skill, --max-turns 3, --setting-sources empty, --strict-mcp-config, ENABLE_CLAUDEAI_MCP_SERVERS=false; fired = the Skill tool was called with this skill's name; plugin_fired also counts the plugin's slash command called through the Skill tool",
+  "note": "one sample per query: a sanity check, not a rate. 'before' = description published at commit 7b7b271; 'after' = final description of this version; 'after_variant_always_use' = an earlier wording (starting 'Always use this skill when') run the same day, kept to show the spread between wordings and runs.",
+  "results": [
+    {
+      "query": "I run a 6-person dev team and review every AI-written pull request line by line. It eats my week. Which changes can I stop reviewing so closely?",
+      "should_trigger": true,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semmetis:semmetis"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semmetis:semmetis"
+        ]
+      }
+    },
+    {
+      "query": "Our agents ask for approval on everything and my team clicks yes without reading. How do we decide what really needs a human?",
+      "should_trigger": true,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semmetis:semmetis"
+        ]
+      },
+      "after_variant_always_use": {
+        "fired": true,
+        "plugin_fired": true,
+        "calls": [
+          "semmetis:semmetis"
+        ]
+      }
+    },
+    {
+      "query": "Please review this function for bugs: def f(x): return 1 / (x - x)",
+      "should_trigger": false,
+      "before": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      },
+      "after_variant_always_use": {
+        "fired": false,
+        "plugin_fired": false,
+        "calls": []
+      }
+    }
+  ]
+}

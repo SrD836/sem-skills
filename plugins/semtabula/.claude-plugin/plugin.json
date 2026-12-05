@@ -1,0 +1,10 @@
+{
+  "name": "semtabula",
+  "version": "1.0.1",
+  "description": "Turn a fuzzy idea or an undecided question into a clear text by writing: you are the author, agents interview, check and review. Use when the user says \"help me think this through by writing\", \"I do not know what I think about X\", \"turn my messy notes into a clear argument\", \"did we really think this memo through?\", \"write the design doc\" when the point is to decide, or pastes a rambling dump. Do not use for routine messages, marketing copy, summaries of text the user already understands, fact lookup or journaling for emotional relief.",
+  "author": { "name": "Semanalia" },
+  "homepage": "https://semanalia.com/posts/025-writing-to-think/",
+  "repository": "https://github.com/SrD836/sem-skills",
+  "license": "MIT",
+  "keywords": ["writing-to-think", "drafting", "claim-checking", "thinking-tools", "subagents"]
+}
